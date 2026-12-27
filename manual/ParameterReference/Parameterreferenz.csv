@@ -1,0 +1,316 @@
+﻿plugin;id;vst3_param_id;name;unit;minimum;maximum;default;normalization_scale;normalized_minimum;normalized_maximum;automatable;choices;source_description
+Equalizer;output_db;28191868;Output;dB;-24;24;0;linear;0;1;true;;Post-EQ output trim
+Equalizer;auto_gain;1660902415;Auto Gain;;0;1;0;toggle;0;1;true;Off / On;Compensate estimated average spectral gain
+Equalizer;bypass;773352680;Bypass;;0;1;0;toggle;0;1;true;Off / On;Crossfade to the unprocessed signal
+Equalizer;low_cut_on;1935303751;Low Cut On;;0;1;0;toggle;0;1;true;Off / On;Enable the Butterworth cut
+Equalizer;low_cut_hz;1935303546;Low Cut Frequency;Hz;20;20000;35;logarithmic;0;1;true;;Cut frequency, limited by the sample rate
+Equalizer;low_cut_slope;1144292931;Low Cut Slope;dB/oct;0;3;0;enumeration;0;1;true;12 / 24 / 36 / 48;Select the number of cascaded second-order stages
+Equalizer;high_cut_on;1527879225;High Cut On;;0;1;0;toggle;0;1;true;Off / On;Enable the Butterworth cut
+Equalizer;high_cut_hz;1527879020;High Cut Frequency;Hz;20;20000;18000;logarithmic;0;1;true;;Cut frequency, limited by the sample rate
+Equalizer;high_cut_slope;1137817361;High Cut Slope;dB/oct;0;3;0;enumeration;0;1;true;12 / 24 / 36 / 48;Select the number of cascaded second-order stages
+Equalizer;band1_on;280861794;Band 1 On;;0;1;1;toggle;0;1;true;Off / On;Enable this parametric band
+Equalizer;band1_type;1472891133;Band 1 Type;;0;3;0;enumeration;0;1;true;Bell / Low Shelf / High Shelf / Notch;Select the filter response
+Equalizer;band1_hz;280861589;Band 1 Frequency;Hz;20;20000;60;logarithmic;0;1;true;;Centre or corner frequency, limited by the sample rate
+Equalizer;band1_db;280861441;Band 1 Gain;dB;-18;18;0;linear;0;1;true;;Boost or cut for bell and shelf filters
+Equalizer;band1_q;1810175374;Band 1 Q;;0.15;18;0.7071068;logarithmic;0;1;true;;Resonance or bandwidth factor
+Equalizer;band1_route;560328934;Band 1 Channel;;0;4;0;enumeration;0;1;true;Stereo / Left / Right / Mid / Side;Select the stereo channel or matrix component
+Equalizer;band2_on;280891585;Band 2 On;;0;1;1;toggle;0;1;true;Off / On;Enable this parametric band
+Equalizer;band2_type;1501520284;Band 2 Type;;0;3;0;enumeration;0;1;true;Bell / Low Shelf / High Shelf / Notch;Select the filter response
+Equalizer;band2_hz;280891380;Band 2 Frequency;Hz;20;20000;120;logarithmic;0;1;true;;Centre or corner frequency, limited by the sample rate
+Equalizer;band2_db;280891232;Band 2 Gain;dB;-18;18;0;linear;0;1;true;;Boost or cut for bell and shelf filters
+Equalizer;band2_q;1810176335;Band 2 Q;;0.15;18;0.7071068;logarithmic;0;1;true;;Resonance or bandwidth factor
+Equalizer;band2_route;1447832615;Band 2 Channel;;0;4;0;enumeration;0;1;true;Stereo / Left / Right / Mid / Side;Select the stereo channel or matrix component
+Equalizer;band3_on;280921376;Band 3 On;;0;1;1;toggle;0;1;true;Off / On;Enable this parametric band
+Equalizer;band3_type;1530149435;Band 3 Type;;0;3;0;enumeration;0;1;true;Bell / Low Shelf / High Shelf / Notch;Select the filter response
+Equalizer;band3_hz;280921171;Band 3 Frequency;Hz;20;20000;250;logarithmic;0;1;true;;Centre or corner frequency, limited by the sample rate
+Equalizer;band3_db;280921023;Band 3 Gain;dB;-18;18;0;linear;0;1;true;;Boost or cut for bell and shelf filters
+Equalizer;band3_q;1810177296;Band 3 Q;;0.15;18;0.7071068;logarithmic;0;1;true;;Resonance or bandwidth factor
+Equalizer;band3_route;187852648;Band 3 Channel;;0;4;0;enumeration;0;1;true;Stereo / Left / Right / Mid / Side;Select the stereo channel or matrix component
+Equalizer;band4_on;280951167;Band 4 On;;0;1;1;toggle;0;1;true;Off / On;Enable this parametric band
+Equalizer;band4_type;1558778586;Band 4 Type;;0;3;0;enumeration;0;1;true;Bell / Low Shelf / High Shelf / Notch;Select the filter response
+Equalizer;band4_hz;280950962;Band 4 Frequency;Hz;20;20000;500;logarithmic;0;1;true;;Centre or corner frequency, limited by the sample rate
+Equalizer;band4_db;280950814;Band 4 Gain;dB;-18;18;0;linear;0;1;true;;Boost or cut for bell and shelf filters
+Equalizer;band4_q;1810178257;Band 4 Q;;0.15;18;0.7071068;logarithmic;0;1;true;;Resonance or bandwidth factor
+Equalizer;band4_route;1075356329;Band 4 Channel;;0;4;0;enumeration;0;1;true;Stereo / Left / Right / Mid / Side;Select the stereo channel or matrix component
+Equalizer;band5_on;280980958;Band 5 On;;0;1;0;toggle;0;1;true;Off / On;Enable this parametric band
+Equalizer;band5_type;1587407737;Band 5 Type;;0;3;0;enumeration;0;1;true;Bell / Low Shelf / High Shelf / Notch;Select the filter response
+Equalizer;band5_hz;280980753;Band 5 Frequency;Hz;20;20000;1000;logarithmic;0;1;true;;Centre or corner frequency, limited by the sample rate
+Equalizer;band5_db;280980605;Band 5 Gain;dB;-18;18;0;linear;0;1;true;;Boost or cut for bell and shelf filters
+Equalizer;band5_q;1810179218;Band 5 Q;;0.15;18;0.7071068;logarithmic;0;1;true;;Resonance or bandwidth factor
+Equalizer;band5_route;1962860010;Band 5 Channel;;0;4;0;enumeration;0;1;true;Stereo / Left / Right / Mid / Side;Select the stereo channel or matrix component
+Equalizer;band6_on;281010749;Band 6 On;;0;1;0;toggle;0;1;true;Off / On;Enable this parametric band
+Equalizer;band6_type;1616036888;Band 6 Type;;0;3;0;enumeration;0;1;true;Bell / Low Shelf / High Shelf / Notch;Select the filter response
+Equalizer;band6_hz;281010544;Band 6 Frequency;Hz;20;20000;2500;logarithmic;0;1;true;;Centre or corner frequency, limited by the sample rate
+Equalizer;band6_db;281010396;Band 6 Gain;dB;-18;18;0;linear;0;1;true;;Boost or cut for bell and shelf filters
+Equalizer;band6_q;1810180179;Band 6 Q;;0.15;18;0.7071068;logarithmic;0;1;true;;Resonance or bandwidth factor
+Equalizer;band6_route;702880043;Band 6 Channel;;0;4;0;enumeration;0;1;true;Stereo / Left / Right / Mid / Side;Select the stereo channel or matrix component
+Equalizer;band7_on;281040540;Band 7 On;;0;1;0;toggle;0;1;true;Off / On;Enable this parametric band
+Equalizer;band7_type;1644666039;Band 7 Type;;0;3;0;enumeration;0;1;true;Bell / Low Shelf / High Shelf / Notch;Select the filter response
+Equalizer;band7_hz;281040335;Band 7 Frequency;Hz;20;20000;6000;logarithmic;0;1;true;;Centre or corner frequency, limited by the sample rate
+Equalizer;band7_db;281040187;Band 7 Gain;dB;-18;18;0;linear;0;1;true;;Boost or cut for bell and shelf filters
+Equalizer;band7_q;1810181140;Band 7 Q;;0.15;18;0.7071068;logarithmic;0;1;true;;Resonance or bandwidth factor
+Equalizer;band7_route;1590383724;Band 7 Channel;;0;4;0;enumeration;0;1;true;Stereo / Left / Right / Mid / Side;Select the stereo channel or matrix component
+Equalizer;band8_on;281070331;Band 8 On;;0;1;0;toggle;0;1;true;Off / On;Enable this parametric band
+Equalizer;band8_type;1673295190;Band 8 Type;;0;3;0;enumeration;0;1;true;Bell / Low Shelf / High Shelf / Notch;Select the filter response
+Equalizer;band8_hz;281070126;Band 8 Frequency;Hz;20;20000;12000;logarithmic;0;1;true;;Centre or corner frequency, limited by the sample rate
+Equalizer;band8_db;281069978;Band 8 Gain;dB;-18;18;0;linear;0;1;true;;Boost or cut for bell and shelf filters
+Equalizer;band8_q;1810182101;Band 8 Q;;0.15;18;0.7071068;logarithmic;0;1;true;;Resonance or bandwidth factor
+Equalizer;band8_route;330403757;Band 8 Channel;;0;4;0;enumeration;0;1;true;Stereo / Left / Right / Mid / Side;Select the stereo channel or matrix component
+Compressor;threshold_db;743813330;Threshold;dB;-60;0;-18;linear;0;1;true;;Level above which gain reduction engages
+Compressor;ratio;108285963;Ratio;:1;1;30;4;logarithmic;0;1;true;;Compression ratio above the threshold
+Compressor;attack_ms;1668579069;Attack;ms;0.1;150;10;logarithmic;0;1;true;;Gain reduction attack time constant
+Compressor;release_ms;630356190;Release;ms;10;1500;110;logarithmic;0;1;true;;Gain recovery time constant
+Compressor;knee_db;1571715322;Knee;dB;0;36;6;linear;0;1;true;;Soft-knee width. Zero selects hard knee
+Compressor;makeup_db;1286510452;Makeup;dB;-6;30;0;linear;0;1;true;;Gain added to the compressed path
+Compressor;lookahead_ms;1044844675;Lookahead;ms;0;20;2;linear;0;1;true;;Detector lead for feedforward or external control
+Compressor;mix_pct;1073477758;Parallel;%;0;100;100;linear;0;1;true;;Blend between compressed and latency-aligned dry audio
+Compressor;stereo_link_pct;864555907;Stereo Link;%;0;100;100;linear;0;1;true;;How strongly the louder detector links stereo gain
+Compressor;sc_hpf_hz;538201442;SC Low Cut;Hz;20;1600;20;logarithmic;0;1;true;;High-pass detector filter. At 20 Hz the filter is bypassed
+Compressor;sc_lpf_hz;652718046;SC High Cut;Hz;120;20000;20000;logarithmic;0;1;true;;Low-pass detector filter. At 20 kHz the filter is bypassed
+Compressor;auto_release;1062833527;Auto Release;;0;1;0;toggle;0;1;true;Off / On;Vary release according to gain reduction
+Compressor;detector;1048254406;Detector;;0;1;0;enumeration;0;1;true;Peak / RMS;Select sample peak or smoothed RMS detection
+Compressor;topology;1196016239;Topology;;0;1;0;enumeration;0;1;true;Feedforward / Feedback;Select feedforward or internal feedback detection
+Compressor;sc_source;852663530;SC Source;;0;1;0;enumeration;0;1;true;Internal / External;Use the main input or the host auxiliary input
+Compressor;sc_listen;646660758;SC Listen;;0;1;0;toggle;0;1;true;Off / On;Route the filtered sidechain signal to the output
+Compressor;bypass;773352680;Bypass;;0;1;0;toggle;0;1;true;Off / On;Pass latency-aligned dry audio
+Limiter;ceiling_db;491661120;Ceiling;dB;-24;0;-1;linear;0;1;true;;Output limit relative to full scale
+Limiter;input_db;470715667;Input Gain;dB;-24;36;0;linear;0;1;true;;Drive into the limiting detector
+Limiter;lookahead_ms;1044844675;Lookahead;ms;0;20;5;linear;0;1;true;;How far the detector looks ahead within the fixed delay budget
+Limiter;release_ms;630356190;Release;ms;10;1000;110;logarithmic;0;1;true;;Gain recovery time constant
+Limiter;mode;3357091;Mode;;0;1;1;enumeration;0;1;true;Sample Peak / True Peak;Use sample peaks or intersample estimates
+Limiter;oversampling;1420097723;Oversampling;;0;2;1;enumeration;0;1;true;2x / 4x / 8x;Polyphase interpolation factor of the true-peak detector
+Limiter;auto_release;1062833527;Auto Release;;0;1;0;toggle;0;1;true;Off / On;Vary release according to gain reduction
+Limiter;stereo_link_pct;864555907;Stereo Link;%;0;100;100;linear;0;1;true;;Share attenuation across stereo channels
+Limiter;bypass;773352680;Bypass;;0;1;0;toggle;0;1;true;Off / On;Pass latency-aligned dry audio
+Ducking;mode;3357091;Mode;;0;3;0;enumeration;0;1;true;Host Sync / Free / MIDI / Audio;Trigger or synchronise the envelope
+Ducking;division;364720301;Division;;0;8;3;enumeration;0;1;true;1/32 / 1/16 / 1/8 / 1/4 / 1/2 / 1 Bar / 2 Bars / 4 Bars / 8 Bars;Host tempo-synchronised cycle length
+Ducking;note_form;1780563185;Note Form;;0;2;0;enumeration;0;1;true;Straight / Triplet / Dotted;Scale the duration by musical note form
+Ducking;period_ms;566597860;Period;ms;20;8000;500;logarithmic;0;1;true;;Length of a free-running or triggered cycle
+Ducking;phase_deg;1721796418;Phase;deg;0;360;0;linear;0;1;true;;Offset within the curve
+Ducking;depth_pct;1462014309;Depth;%;0;100;100;linear;0;1;true;;Amount by which the curve changes gain
+Ducking;mix_pct;1073477758;Dry/Wet;%;0;100;100;linear;0;1;true;;Blend between dry and envelope-controlled audio
+Ducking;attack_ms;1668579069;Attack;ms;0.1;50;1;logarithmic;0;1;true;;Minimum smoothing time when the level drops
+Ducking;release_ms;630356190;Release;ms;0.1;100;4;logarithmic;0;1;true;;Minimum smoothing time when the level rises
+Ducking;trigger_db;1363517541;Audio Trigger;dB;-60;0;-24;linear;0;1;true;;Sidechain peak required to begin a curve cycle
+Ducking;bypass;773352680;Bypass;;0;1;0;toggle;0;1;true;Off / On;Pass dry audio with a short crossfade
+Ducking;node1_time;219424413;Point 1 Time;;0;1;0;linear;0;1;false;;Normalised horizontal curve position
+Ducking;node1_gain;219029327;Point 1 Gain;;0;1;0.05;linear;0;1;true;;Curve gain as a linear multiplier
+Ducking;node1_shape;358741457;Point 1 Curvature;;-1;1;0;linear;0;1;true;;Curve segment leaving this point
+Ducking;node2_time;248053564;Point 2 Time;;0;1;0.06;linear;0;1;true;;Normalised horizontal curve position
+Ducking;node2_gain;247658478;Point 2 Gain;;0;1;0.05;linear;0;1;true;;Curve gain as a linear multiplier
+Ducking;node2_shape;1246245138;Point 2 Curvature;;-1;1;0;linear;0;1;true;;Curve segment leaving this point
+Ducking;node3_time;276682715;Point 3 Time;;0;1;0.2;linear;0;1;true;;Normalised horizontal curve position
+Ducking;node3_gain;276287629;Point 3 Gain;;0;1;0.26;linear;0;1;true;;Curve gain as a linear multiplier
+Ducking;node3_shape;2133748819;Point 3 Curvature;;-1;1;0.15;linear;0;1;true;;Curve segment leaving this point
+Ducking;node4_time;305311866;Point 4 Time;;0;1;0.38;linear;0;1;true;;Normalised horizontal curve position
+Ducking;node4_gain;304916780;Point 4 Gain;;0;1;0.66;linear;0;1;true;;Curve gain as a linear multiplier
+Ducking;node4_shape;873768852;Point 4 Curvature;;-1;1;-0.15;linear;0;1;true;;Curve segment leaving this point
+Ducking;node5_time;333941017;Point 5 Time;;0;1;0.54;linear;0;1;true;;Normalised horizontal curve position
+Ducking;node5_gain;333545931;Point 5 Gain;;0;1;0.92;linear;0;1;true;;Curve gain as a linear multiplier
+Ducking;node5_shape;1761272533;Point 5 Curvature;;-1;1;0;linear;0;1;true;;Curve segment leaving this point
+Ducking;node6_time;362570168;Point 6 Time;;0;1;0.7;linear;0;1;true;;Normalised horizontal curve position
+Ducking;node6_gain;362175082;Point 6 Gain;;0;1;1;linear;0;1;true;;Curve gain as a linear multiplier
+Ducking;node6_shape;501292566;Point 6 Curvature;;-1;1;0;linear;0;1;true;;Curve segment leaving this point
+Ducking;node7_time;391199319;Point 7 Time;;0;1;0.85;linear;0;1;true;;Normalised horizontal curve position
+Ducking;node7_gain;390804233;Point 7 Gain;;0;1;1;linear;0;1;true;;Curve gain as a linear multiplier
+Ducking;node7_shape;1388796247;Point 7 Curvature;;-1;1;0;linear;0;1;true;;Curve segment leaving this point
+Ducking;node8_time;419828470;Point 8 Time;;0;1;1;linear;0;1;false;;Normalised horizontal curve position
+Ducking;node8_gain;419433384;Point 8 Gain;;0;1;1;linear;0;1;true;;Curve gain as a linear multiplier
+Ducking;node8_shape;128816280;Point 8 Curvature;;-1;1;0;linear;0;1;false;;Curve segment leaving this point
+Reverb;model;104069929;Algorithm;;0;4;1;enumeration;0;1;true;Room / Hall / Plate / Chamber / Ambient;Choose the room geometry and density
+Reverb;predelay_ms;476579205;Pre-Delay;ms;0;250;22;linear;0;1;true;;Time before the first reverb input
+Reverb;decay_s;1542036782;Decay;s;0.1;35;2.4;logarithmic;0;1;true;;Approximate mid-band reverberation time to lose 60 dB
+Reverb;early_pct;687443461;Early Reflections;%;0;100;25;linear;0;1;true;;Mix early reflections with the diffuse reverb field
+Reverb;diffusion_pct;1592705383;Diffusion;%;0;100;70;linear;0;1;true;;Controls density of the input diffusion network
+Reverb;damping_pct;1087130660;Damping;%;0;100;45;linear;0;1;true;;Absorb high frequencies in the recirculating field
+Reverb;low_cut_hz;1935303546;Low Cut;Hz;20;2000;70;logarithmic;0;1;true;;High-pass filter on the wet output
+Reverb;high_cut_hz;1527879020;High Cut;Hz;300;20000;11500;logarithmic;0;1;true;;Low-pass filter on the wet output
+Reverb;modulation_pct;1764640670;Modulation;%;0;100;28;linear;0;1;true;;Modulate delay taps to reduce stationary resonances
+Reverb;width_pct;2096282344;Stereo Width;%;0;200;100;linear;0;1;true;;Scale the side component of the wet signal
+Reverb;mix_pct;1073477758;Dry/Wet;%;0;100;22;linear;0;1;true;;Blend dry and reverberated audio
+Reverb;freeze;881080983;Freeze;;0;1;0;toggle;0;1;true;Off / On;Hold the field and fade out new input
+Reverb;bypass;773352680;Bypass;;0;1;0;toggle;0;1;true;Off / On;Pass dry audio with a short crossfade
+Delay;routing;1385652422;Routing;;0;2;1;enumeration;0;1;true;Mono / Stereo / Ping-Pong;Route repeats through mono, stereo or alternating channels
+Delay;model;104069929;Model;;0;1;0;enumeration;0;1;true;Digital / Tape;Crossfade digital delay heads or glide a tape-style head
+Delay;sync;3545755;Tempo Sync;;0;1;0;toggle;0;1;true;Off / On;Calculate repeat time using the host tempo
+Delay;time_ms;833556568;Time;ms;1;4000;375;logarithmic;0;1;true;;Delay time when tempo sync is disabled
+Delay;division;364720301;Division;;0;7;5;enumeration;0;1;true;1/32 / 1/16 / 1/8 Triplet / 1/8 / 1/8 Dotted / 1/4 / 1/2 / 1/1;Host tempo division of the repeats
+Delay;spread_pct;1732108309;Time Spread;%;-50;50;0;linear;0;1;true;;Offset right delay time relative to left in stereo mode
+Delay;feedback_pct;422019367;Feedback;%;0;96;36;linear;0;1;true;;Amount of signal sent round the delay loop
+Delay;cross_pct;1397708898;Cross-Feedback;%;0;100;0;linear;0;1;true;;Fraction of feedback routed to the other channel
+Delay;low_cut_hz;1935303546;Low Cut;Hz;20;2000;20;logarithmic;0;1;true;;High-pass filter in the delay feedback
+Delay;high_cut_hz;1527879020;High Cut;Hz;300;20000;20000;logarithmic;0;1;true;;Low-pass filter in the delay feedback
+Delay;modulation_pct;1764640670;Modulation;%;0;100;0;linear;0;1;true;;Delay time modulation depth
+Delay;mod_rate_hz;52536468;Mod Rate;Hz;0.05;5;0.4;logarithmic;0;1;true;;Delay modulation frequency
+Delay;ducking_db;833699828;Ducking;dB;0;24;0;linear;0;1;true;;Attenuate repeats during the dry signal
+Delay;mix_pct;1073477758;Dry/Wet;%;0;100;22;linear;0;1;true;;Blend dry signal with repeats
+Delay;freeze;881080983;Freeze;;0;1;0;toggle;0;1;true;Off / On;Mute new input and recirculate the stored echoes
+Delay;bypass;773352680;Bypass;;0;1;0;toggle;0;1;true;Off / On;Pass dry audio with a short crossfade
+Multiband;bands;93503710;Band Count;;0;3;1;enumeration;0;1;true;2 / 3 / 4 / 5;Number of frequency bands
+Multiband;crossover_1_hz;1459996715;Crossover 1;Hz;30;18000;120;logarithmic;0;1;true;;Boundary between bands 1 and 2
+Multiband;crossover_2_hz;1460026506;Crossover 2;Hz;30;18000;420;logarithmic;0;1;true;;Boundary between bands 2 and 3
+Multiband;crossover_3_hz;1460056297;Crossover 3;Hz;30;18000;1900;logarithmic;0;1;true;;Boundary between bands 3 and 4
+Multiband;crossover_4_hz;1460086088;Crossover 4;Hz;30;18000;6200;logarithmic;0;1;true;;Boundary between bands 4 and 5
+Multiband;link_pct;1194525468;Stereo Link;%;0;100;100;linear;0;1;true;;Link the channel detectors within each band
+Multiband;source;1250977819;Detector Source;;0;1;0;enumeration;0;1;true;Internal / External;Use the main input or the VST3 auxiliary input
+Multiband;bypass;773352680;Bypass;;0;1;0;toggle;0;1;true;Off / On;Pass dry audio with a crossfade
+Multiband;band1_threshold_db;1090598805;Band 1 Threshold;dB;-60;0;-18;linear;0;1;true;;Level above which compression starts and below which expansion starts
+Multiband;band1_ratio;559910568;Band 1 Ratio;:1;1;20;1;logarithmic;0;1;true;;Compression ratio above the threshold
+Multiband;band1_attack_ms;53815066;Band 1 Attack;ms;0.1;160;15;logarithmic;0;1;true;;Gain reduction attack time
+Multiband;band1_release_ms;2112279649;Band 1 Release;ms;8;1700;110;logarithmic;0;1;true;;Gain reduction release time
+Multiband;band1_makeup_db;1819230097;Band 1 Makeup;dB;-18;24;0;linear;0;1;true;;Gain after dynamics
+Multiband;band1_expansion;550597852;Band 1 Expansion;:1;1;6;1;linear;0;1;true;;Downward expansion ratio below the threshold
+Multiband;band1_solo;1472851618;Band 1 Solo;;0;1;0;toggle;0;1;true;Off / On;Hear the soloed bands
+Multiband;band1_mute;1472678876;Band 1 Mute;;0;1;0;toggle;0;1;true;Off / On;Remove this band from the sum
+Multiband;band2_threshold_db;585040180;Band 2 Threshold;dB;-60;0;-18;linear;0;1;true;;Level above which compression starts and below which expansion starts
+Multiband;band2_ratio;1447414249;Band 2 Ratio;:1;1;20;1;logarithmic;0;1;true;;Compression ratio above the threshold
+Multiband;band2_attack_ms;404347355;Band 2 Attack;ms;0.1;160;15;logarithmic;0;1;true;;Gain reduction attack time
+Multiband;band2_release_ms;93878720;Band 2 Release;ms;8;1700;110;logarithmic;0;1;true;;Gain reduction release time
+Multiband;band2_makeup_db;22278738;Band 2 Makeup;dB;-18;24;0;linear;0;1;true;;Gain after dynamics
+Multiband;band2_expansion;901130141;Band 2 Expansion;:1;1;6;1;linear;0;1;true;;Downward expansion ratio below the threshold
+Multiband;band2_solo;1501480769;Band 2 Solo;;0;1;0;toggle;0;1;true;Off / On;Hear the soloed bands
+Multiband;band2_mute;1501308027;Band 2 Mute;;0;1;0;toggle;0;1;true;Off / On;Remove this band from the sum
+Multiband;band3_threshold_db;79481555;Band 3 Threshold;dB;-60;0;-18;linear;0;1;true;;Level above which compression starts and below which expansion starts
+Multiband;band3_ratio;187434282;Band 3 Ratio;:1;1;20;1;logarithmic;0;1;true;;Compression ratio above the threshold
+Multiband;band3_attack_ms;754879644;Band 3 Attack;ms;0.1;160;15;logarithmic;0;1;true;;Gain reduction attack time
+Multiband;band3_release_ms;222961439;Band 3 Release;ms;8;1700;110;logarithmic;0;1;true;;Gain reduction release time
+Multiband;band3_makeup_db;372811027;Band 3 Makeup;dB;-18;24;0;linear;0;1;true;;Gain after dynamics
+Multiband;band3_expansion;1251662430;Band 3 Expansion;:1;1;6;1;linear;0;1;true;;Downward expansion ratio below the threshold
+Multiband;band3_solo;1530109920;Band 3 Solo;;0;1;0;toggle;0;1;true;Off / On;Hear the soloed bands
+Multiband;band3_mute;1529937178;Band 3 Mute;;0;1;0;toggle;0;1;true;Off / On;Remove this band from the sum
+Multiband;band4_threshold_db;1721406578;Band 4 Threshold;dB;-60;0;-18;linear;0;1;true;;Level above which compression starts and below which expansion starts
+Multiband;band4_ratio;1074937963;Band 4 Ratio;:1;1;20;1;logarithmic;0;1;true;;Compression ratio above the threshold
+Multiband;band4_attack_ms;1105411933;Band 4 Attack;ms;0.1;160;15;logarithmic;0;1;true;;Gain reduction attack time
+Multiband;band4_release_ms;352044158;Band 4 Release;ms;8;1700;110;logarithmic;0;1;true;;Gain reduction release time
+Multiband;band4_makeup_db;723343316;Band 4 Makeup;dB;-18;24;0;linear;0;1;true;;Gain after dynamics
+Multiband;band4_expansion;1602194719;Band 4 Expansion;:1;1;6;1;linear;0;1;true;;Downward expansion ratio below the threshold
+Multiband;band4_solo;1558739071;Band 4 Solo;;0;1;0;toggle;0;1;true;Off / On;Hear the soloed bands
+Multiband;band4_mute;1558566329;Band 4 Mute;;0;1;0;toggle;0;1;true;Off / On;Remove this band from the sum
+Multiband;band5_threshold_db;1215847953;Band 5 Threshold;dB;-60;0;-18;linear;0;1;true;;Level above which compression starts and below which expansion starts
+Multiband;band5_ratio;1962441644;Band 5 Ratio;:1;1;20;1;logarithmic;0;1;true;;Compression ratio above the threshold
+Multiband;band5_attack_ms;1455944222;Band 5 Attack;ms;0.1;160;15;logarithmic;0;1;true;;Gain reduction attack time
+Multiband;band5_release_ms;481126877;Band 5 Release;ms;8;1700;110;logarithmic;0;1;true;;Gain reduction release time
+Multiband;band5_makeup_db;1073875605;Band 5 Makeup;dB;-18;24;0;linear;0;1;true;;Gain after dynamics
+Multiband;band5_expansion;1952727008;Band 5 Expansion;:1;1;6;1;linear;0;1;true;;Downward expansion ratio below the threshold
+Multiband;band5_solo;1587368222;Band 5 Solo;;0;1;0;toggle;0;1;true;Off / On;Hear the soloed bands
+Multiband;band5_mute;1587195480;Band 5 Mute;;0;1;0;toggle;0;1;true;Off / On;Remove this band from the sum
+Saturation;model;104069929;Model;;0;5;0;enumeration;0;1;true;Tube / Tape / Transistor / Soft Clip / Hard Clip / Waveshape;Select the nonlinear transfer curve
+Saturation;input_db;470715667;Input Gain;dB;-24;24;0;linear;0;1;true;;Trim before the drive stage
+Saturation;drive_db;1549202259;Drive;dB;-6;36;6;linear;0;1;true;;Level feeding the nonlinear curve
+Saturation;bias;3023545;Bias;;-0.6;0.6;0;linear;0;1;true;;Offset the curve and change harmonic symmetry
+Saturation;tone_hz;1006254847;Tone;Hz;650;20000;17500;logarithmic;0;1;true;;Low-pass corner frequency of the coloured path
+Saturation;output_db;28191868;Output Gain;dB;-24;24;0;linear;0;1;true;;Trim after dry and wet signals are combined
+Saturation;mix_pct;1073477758;Dry/Wet;%;0;100;100;linear;0;1;true;;Blend the distorted and latency-aligned dry signals
+Saturation;oversampling;1420097723;Oversampling;;0;3;2;enumeration;0;1;true;Off / 2x / 4x / 8x;Run the nonlinear processor at a multiple of the host sample rate
+Saturation;compensate;1414150455;Auto Gain;;0;1;0;toggle;0;1;true;Off / On;Apply approximate drive-dependent make-down gain
+Saturation;bypass;773352680;Bypass;;0;1;0;toggle;0;1;true;Off / On;Pass latency-aligned input audio
+Gate;mode;3357091;Mode;;0;2;0;enumeration;0;1;true;Gate / Expander / Rhythm;Select a noise gate, downward expander or rhythmic gate
+Gate;threshold_db;743813330;Threshold;dB;-78;0;-32;linear;0;1;true;;Detector level required to open the gate
+Gate;attack_ms;1668579069;Attack;ms;0.1;150;1.5;logarithmic;0;1;true;;Gain recovery time when opening the gate
+Gate;hold_ms;1091752230;Hold;ms;0;500;35;linear;0;1;true;;Keep the gate open after signal falls below the threshold
+Gate;release_ms;630356190;Release;ms;2;2000;90;logarithmic;0;1;true;;Fade-out time when closing the gate
+Gate;hysteresis_db;109784966;Hysteresis;dB;0;24;4;linear;0;1;true;;How far the closing threshold lies below the opening threshold
+Gate;range_db;252859072;Range;dB;0;90;60;linear;0;1;true;;Maximum attenuation when the gate closes
+Gate;ratio;108285963;Expansion Ratio;:1;1;8;2;linear;0;1;true;;Downward expansion ratio below threshold
+Gate;sc_hpf_hz;538201442;SC Low Cut;Hz;20;2000;20;logarithmic;0;1;true;;High-pass filter in the detector path
+Gate;sc_lpf_hz;652718046;SC High Cut;Hz;300;20000;20000;logarithmic;0;1;true;;Low-pass filter in the detector path
+Gate;source;1250977819;Detector Source;;0;1;0;enumeration;0;1;true;Internal / External;Route the host auxiliary input into detection
+Gate;division;364720301;Pattern Length;;0;3;1;enumeration;0;1;true;Half Bar / 1 Bar / 2 Bars / 4 Bars;Duration of the 16-step cycle at host tempo
+Gate;bypass;773352680;Bypass;;0;1;0;toggle;0;1;true;Off / On;Pass dry audio with a crossfade
+Gate;step1;109761253;Step 1;;0;1;1;toggle;0;1;true;Off / On;Open the gate during this rhythmic step
+Gate;step2;109761254;Step 2;;0;1;0;toggle;0;1;true;Off / On;Open the gate during this rhythmic step
+Gate;step3;109761255;Step 3;;0;1;0;toggle;0;1;true;Off / On;Open the gate during this rhythmic step
+Gate;step4;109761256;Step 4;;0;1;0;toggle;0;1;true;Off / On;Open the gate during this rhythmic step
+Gate;step5;109761257;Step 5;;0;1;1;toggle;0;1;true;Off / On;Open the gate during this rhythmic step
+Gate;step6;109761258;Step 6;;0;1;0;toggle;0;1;true;Off / On;Open the gate during this rhythmic step
+Gate;step7;109761259;Step 7;;0;1;0;toggle;0;1;true;Off / On;Open the gate during this rhythmic step
+Gate;step8;109761260;Step 8;;0;1;0;toggle;0;1;true;Off / On;Open the gate during this rhythmic step
+Gate;step9;109761261;Step 9;;0;1;1;toggle;0;1;true;Off / On;Open the gate during this rhythmic step
+Gate;step10;1255115243;Step 10;;0;1;0;toggle;0;1;true;Off / On;Open the gate during this rhythmic step
+Gate;step11;1255115244;Step 11;;0;1;0;toggle;0;1;true;Off / On;Open the gate during this rhythmic step
+Gate;step12;1255115245;Step 12;;0;1;0;toggle;0;1;true;Off / On;Open the gate during this rhythmic step
+Gate;step13;1255115246;Step 13;;0;1;1;toggle;0;1;true;Off / On;Open the gate during this rhythmic step
+Gate;step14;1255115247;Step 14;;0;1;0;toggle;0;1;true;Off / On;Open the gate during this rhythmic step
+Gate;step15;1255115248;Step 15;;0;1;0;toggle;0;1;true;Off / On;Open the gate during this rhythmic step
+Gate;step16;1255115249;Step 16;;0;1;0;toggle;0;1;true;Off / On;Open the gate during this rhythmic step
+Stereo;width_pct;2096282344;Width;%;0;200;100;linear;0;1;true;;Scale the side component while preserving mid gain
+Stereo;balance_pct;1646952702;Balance;%;-100;100;0;linear;0;1;true;;Attenuate left or right to adjust balance
+Stereo;mid_db;1073137109;Mid Gain;dB;-24;18;0;linear;0;1;true;;Trim the mid component
+Stereo;side_db;2085224550;Side Gain;dB;-24;18;0;linear;0;1;true;;Trim the side component
+Stereo;bass_crossover_hz;1733917053;Bass Crossover;Hz;30;600;125;logarithmic;0;1;true;;Frequency of the bass mono crossover
+Stereo;audit;93166555;Monitor;;0;2;0;enumeration;0;1;true;Stereo / Mono / Side;Hear the stereo image, mono sum, or only the side component
+Stereo;bass_mono;731668547;Bass Mono;;0;1;0;toggle;0;1;true;Off / On;Remove side signal below the crossover
+Stereo;swap;3543443;Swap L/R;;0;1;0;toggle;0;1;true;Off / On;Swap the input channels
+Stereo;invert_left;916696784;Invert Left;;0;1;0;toggle;0;1;true;Off / On;Reverse the polarity of the left channel
+Stereo;invert_right;505973875;Invert Right;;0;1;0;toggle;0;1;true;Off / On;Reverse the polarity of the right channel
+Stereo;bypass;773352680;Bypass;;0;1;0;toggle;0;1;true;Off / On;Pass dry audio with a crossfade
+Chorus;mode;3357091;Mode;;0;6;0;enumeration;0;1;true;Chorus / Ensemble / Flanger / Phaser / Vibrato / Tremolo / Auto-Pan;Select the modulation circuit
+Chorus;wave;3642105;LFO Shape;;0;4;0;enumeration;0;1;true;Sine / Triangle / Ramp Up / Ramp Down / Square;Shape of the modulation oscillator
+Chorus;rate_hz;983464145;Rate;Hz;0.03;20;0.65;logarithmic;0;1;true;;Free-running LFO frequency
+Chorus;depth_pct;1462014309;Depth;%;0;100;45;linear;0;1;true;;Modulation excursion
+Chorus;feedback_pct;422019367;Feedback;%;-85;85;0;linear;0;1;true;;Signed regeneration for flanger and phaser
+Chorus;phase_deg;1721796418;Stereo Phase;deg;0;180;90;linear;0;1;true;;Right channel phase offset
+Chorus;sync;3545755;Tempo Sync;;0;1;0;toggle;0;1;true;Off / On;Derive LFO rate from the host tempo
+Chorus;division;364720301;LFO Period;;0;7;3;enumeration;0;1;true;1/16 / 1/8 / 1/8 Dotted / 1/4 / 1/4 Dotted / 1/2 / 1 Bar (4/4) / 2 Bars (4/4);Musical period used in Tempo Sync
+Chorus;mix_pct;1073477758;Mix;%;0;100;50;linear;0;1;true;;Blend the effect against the input
+Chorus;bypass;773352680;Bypass;;0;1;0;toggle;0;1;true;Off / On;Blend to the input
+Transient;attack_db;1668578773;Attack;dB;-18;18;0;linear;0;1;true;;Boost or soften the onset of a sound
+Transient;sustain_db;1312798746;Sustain;dB;-18;18;0;linear;0;1;true;;Raise or lower the part after the onset
+Transient;sensitivity_pct;1599248193;Sensitivity;%;0;100;60;linear;0;1;true;;Weigh smaller and quieter onsets more strongly
+Transient;split;109648666;Multiband;;0;1;0;toggle;0;1;true;Off / On;Detect and shape the low and high bands independently
+Transient;crossover_hz;926659613;Crossover;Hz;100;8000;850;logarithmic;0;1;true;;Two-band split point
+Transient;output_db;28191868;Output;dB;-18;12;0;linear;0;1;true;;Apply output gain to the processed path
+Transient;mix_pct;1073477758;Mix;%;0;100;100;linear;0;1;true;;Blend processed and input signals
+Transient;bypass;773352680;Bypass;;0;1;0;toggle;0;1;true;Off / On;Blend to the input
+Filter;mode;3357091;Mode;;0;4;0;enumeration;0;1;true;Low-Pass / High-Pass / Band-Pass / Notch / Comb;Filter topology
+Filter;model;104069929;Model;;0;2;0;enumeration;0;1;true;Clean / Warm / Driven;Select clean, soft saturation or stronger inter-stage saturation
+Filter;stages;1254989109;Slope;;0;3;0;enumeration;0;1;true;1 × 12 dB / 2 × 12 dB / 3 × 12 dB / 4 × 12 dB;Number of cascaded sections outside Comb mode
+Filter;cutoff_hz;199910052;Cutoff;Hz;20;20000;1800;logarithmic;0;1;true;;Corner, center or comb-notch spacing
+Filter;q;113;Resonance;;0.25;9;0.7071068;logarithmic;0;1;true;;Filter Q or comb notch depth
+Filter;drive_db;1549202259;Drive;dB;0;24;0;linear;0;1;true;;Gain before the filter circuit
+Filter;wave;3642105;LFO Shape;;0;4;0;enumeration;0;1;true;Sine / Triangle / Ramp Up / Ramp Down / Square;Shape of the cutoff oscillator
+Filter;rate_hz;983464145;LFO Rate;Hz;0.03;20;0.7;logarithmic;0;1;true;;Free-running modulation rate
+Filter;sync;3545755;Tempo Sync;;0;1;0;toggle;0;1;true;Off / On;Derive LFO rate from the host tempo
+Filter;division;364720301;LFO Period;;0;7;3;enumeration;0;1;true;1/16 / 1/8 / 1/8 Dotted / 1/4 / 1/4 Dotted / 1/2 / 1 Bar (4/4) / 2 Bars (4/4);Musical period used in Tempo Sync
+Filter;lfo_oct;91773974;LFO Depth;oct;0;4;0;linear;0;1;true;;Bipolar cutoff shift
+Filter;env_oct;557197006;Envelope Depth;oct;-4;4;0;linear;0;1;true;;Cutoff shift at a loud input level
+Filter;attack_ms;1668579069;Env Attack;ms;0.3;250;5;logarithmic;0;1;true;;Envelope follower attack
+Filter;release_ms;630356190;Env Release;ms;4;2000;90;logarithmic;0;1;true;;Envelope follower release
+Filter;mix_pct;1073477758;Mix;%;0;100;100;linear;0;1;true;;Blend filtered and direct signal
+Filter;bypass;773352680;Bypass;;0;1;0;toggle;0;1;true;Off / On;Blend to the input
+DeEsser;low_hz;1050615261;Band Low;Hz;1000;12500;4500;logarithmic;0;1;true;;High-pass edge of the sibilance detector and split band
+DeEsser;high_hz;915478735;Band High;Hz;1800;20000;10500;logarithmic;0;1;true;;Low-pass edge of the sibilance detector and split band
+DeEsser;threshold_db;743813330;Threshold;dB;-65;-2;-29;linear;0;1;true;;Manual detector threshold or automatic sensitivity offset
+DeEsser;range_db;252859072;Range;dB;0;30;10;linear;0;1;true;;Maximum gain reduction
+DeEsser;attack_ms;1668579069;Attack;ms;0.15;35;1.5;logarithmic;0;1;true;;Gain reduction onset time constant
+DeEsser;release_ms;630356190;Release;ms;5;550;65;logarithmic;0;1;true;;Gain reduction recovery time constant
+DeEsser;mode;3357091;Processing;;0;1;1;enumeration;0;1;true;Broadband / Split Band;Reduce the whole signal or only the sibilance band
+DeEsser;auto_sensitivity;1231834127;Auto Sensitivity;;0;1;0;toggle;0;1;true;Off / On;Adapt the threshold to recent broadband signal level
+DeEsser;listen;1044975047;Listen;;0;1;0;toggle;0;1;true;Off / On;Audition the band selected by the detector filters
+DeEsser;bypass;773352680;Bypass;;0;1;0;toggle;0;1;true;Off / On;Blend to the input
+Pitch;scale;109250890;Scale;;0;4;0;enumeration;0;1;true;Chromatic / Major / Natural Minor / Major Pentatonic / Minor Pentatonic;Allowed target intervals for automatic correction
+Pitch;root;3506402;Key;;0;11;0;enumeration;0;1;true;C / C# / D / D# / E / F / F# / G / G# / A / A# / B;Root note of the chosen scale
+Pitch;strength_pct;1801332707;Correction;%;0;100;100;linear;0;1;true;;Blend pitch correction relative to the target note
+Pitch;retune_ms;1216836026;Retune Speed;ms;2;450;45;logarithmic;0;1;true;;Time constant for correction
+Pitch;humanize_pct;150933929;Humanize;%;0;100;25;linear;0;1;true;;Retain more variation on stable notes
+Pitch;shift_st;1622122302;Pitch Shift;st;-12;12;0;linear;0;1;true;;Transpose the corrected or uncorrected signal
+Pitch;formants_pct;1836848722;Preserve Formants;%;0;100;70;linear;0;1;true;;Keep more of the spectral envelope in its original frequency region
+Pitch;quality;651215103;Quality;;0;2;0;enumeration;0;1;false;Host Auto / Realtime / High Quality;Select by host render mode or force realtime / high quality
+Pitch;mix_pct;1073477758;Mix;%;0;100;100;linear;0;1;true;;Blend timing-aligned direct and shifted paths
+Pitch;bypass;773352680;Bypass;;0;1;0;toggle;0;1;true;Off / On;Blend to latency-compensated input
+Meter;reset;108404047;Reset;;0;1;0;toggle;0;1;true;Off / On;Reset measurement on the rising edge
+Meter;bypass;773352680;Bypass;;0;1;0;toggle;0;1;true;Off / On;Pass through audio and pause measurement
+Oscilloscope;duration_ms;1669418033;Time Basis;ms;0.5;500;20;logarithmic;0;1;true;;Duration across the plot
+Oscilloscope;channels;1432626128;Channels;;0;4;0;enumeration;0;1;true;Stereo Overlay / Stereo Stacked / Mid / Side / Left / Right;Overlay, compare, or isolate channels
+Oscilloscope;trigger;1087591864;Trigger;;0;2;1;enumeration;0;1;true;Free / Auto / Normal;Free running, trigger with fallback, or trigger only
+Oscilloscope;trigger_source;361476226;Trigger Source;;0;2;0;enumeration;0;1;true;Left / Right / Mid;Channel used for edge detection
+Oscilloscope;trigger_edge;375366628;Trigger Edge;;0;1;0;enumeration;0;1;true;Rising / Falling;Crossing direction
+Oscilloscope;trigger_level;905456189;Trigger Level;;-1;1;0;linear;0;1;true;;Amplitude threshold for edge detection
+Oscilloscope;display_gain_db;899407553;Display Gain;dB;-18;30;0;linear;0;1;true;;Scale the waveform on screen
+Oscilloscope;freeze;881080983;Freeze;;0;1;0;toggle;0;1;true;Off / On;Hold the most recent complete trace
+Spectrum;fft_size;1121336748;FFT Size;;0;4;2;enumeration;0;1;true;512 / 1024 / 2048 / 4096 / 8192;Transform length in samples
+Spectrum;channels;1432626128;Channels;;0;2;0;enumeration;0;1;true;Left / Right / Mid / Side / Mid;Display left/right, mid/side or mono sum
+Spectrum;smoothing_ms;1487745617;Smoothing;ms;0;1500;140;linear;0;1;true;;Average recent bin powers
+Spectrum;peak_hold;554037279;Peak Hold;;0;1;1;toggle;0;1;true;Off / On;Hold spectral maxima before slow decay
+Spectrum;range_db;252859072;Display Range;dB;24;132;90;linear;0;1;true;;Vertical level span
+Spectrum;top_db;1279439784;Top of Display;dBFS;-30;18;3;linear;0;1;true;;Highest plotted level

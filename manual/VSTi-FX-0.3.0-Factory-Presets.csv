@@ -1,0 +1,54 @@
+﻿Plugin;Variant ID;Name;Category;Scope
+VSTi-FX Chorus;1;Wide Chorus;Modulation;Effect preset
+VSTi-FX Chorus;2;Slow Tape Flange;Modulation;Effect preset
+VSTi-FX Chorus;3;Quarter Note Pan;Rhythm;Effect preset
+VSTi-FX Compressor;1;General Purpose;Mixing;Effect preset
+VSTi-FX Compressor;2;Drum Punch;Dynamics;Effect preset
+VSTi-FX Compressor;3;Vocal Control;Dynamics;Effect preset
+VSTi-FX DeEsser;1;Split Presence;Vocals;Effect preset
+VSTi-FX DeEsser;2;Adaptive Voice;Vocals;Effect preset
+VSTi-FX DeEsser;3;Fine Treble;Mixing;Effect preset
+VSTi-FX Delay;1;Flat Stereo;Digital;Effect preset
+VSTi-FX Delay;2;Dotted Ping-Pong;Digital;Effect preset
+VSTi-FX Delay;3;Warm Slap;Tape;Effect preset
+VSTi-FX Ducking;1;Quarter Note Pump;EDM;Effect preset
+VSTi-FX Ducking;2;Eighth Note Pulse;EDM;Effect preset
+VSTi-FX Ducking;3;Free Swell;Sound Design;Effect preset
+VSTi-FX Ducking;101;Deep Pump;Factory curves;Ducking curve
+VSTi-FX Ducking;102;Tight Kick;Factory curves;Ducking curve
+VSTi-FX Ducking;103;Gentle Pulse;Factory curves;Ducking curve
+VSTi-FX Equalizer;1;Flat;Mixing;Effect preset
+VSTi-FX Equalizer;2;Mix Cleanup;Mixing;Effect preset
+VSTi-FX Equalizer;3;Side Air;Stereo;Effect preset
+VSTi-FX Filter;1;Clean Low-Pass;Filters;Effect preset
+VSTi-FX Filter;2;Tempo Sweep;Modulation;Effect preset
+VSTi-FX Filter;3;Warm Envelope;Modulation;Effect preset
+VSTi-FX Gate;1;Noise Gate;Dynamics;Effect preset
+VSTi-FX Gate;2;Floor Expander;Dynamics;Effect preset
+VSTi-FX Gate;3;Four on the Floor;Rhythm;Effect preset
+VSTi-FX Limiter;1;True Peak -1 dB;Mastering;Effect preset
+VSTi-FX Limiter;2;Broadcast Headroom;Mastering;Effect preset
+VSTi-FX Limiter;3;Sample Peak Safety;Mixing;Effect preset
+VSTi-FX Multiband;1;Flat Split;Mixing;Effect preset
+VSTi-FX Multiband;2;Bass Control;Mixing;Effect preset
+VSTi-FX Multiband;3;Wideband Balance;Mixing;Effect preset
+VSTi-FX Oscilloscope;1;Stereo Triggered;Monitoring;Effect preset
+VSTi-FX Oscilloscope;2;Mid Side Comparison;Monitoring;Effect preset
+VSTi-FX Pitch;1;Natural Chromatic;Vocals;Effect preset
+VSTi-FX Pitch;2;Fast Correction;Vocals;Effect preset
+VSTi-FX Pitch;3;Fifth Up;Creative;Effect preset
+VSTi-FX Reverb;1;Warm Hall;Spaces;Effect preset
+VSTi-FX Reverb;2;Small Drum Room;Spaces;Effect preset
+VSTi-FX Reverb;3;Lead Plate;Spaces;Effect preset
+VSTi-FX Reverb;4;Long Wash;Ambient;Effect preset
+VSTi-FX Saturation;1;Tube Colour;Analog;Effect preset
+VSTi-FX Saturation;2;Tape on Drums;Analog;Effect preset
+VSTi-FX Saturation;3;Hard Peak Shaping;Clipping;Effect preset
+VSTi-FX Spectrum;1;Stereo Spectrum;Monitoring;Effect preset
+VSTi-FX Spectrum;2;Mid Side Detail;Monitoring;Effect preset
+VSTi-FX Stereo;1;Flat Stereo;Monitoring;Effect preset
+VSTi-FX Stereo;2;Mono Check;Monitoring;Effect preset
+VSTi-FX Stereo;3;Focused Low End;Mixing;Effect preset
+VSTi-FX Transient;1;Neutral;Dynamics;Effect preset
+VSTi-FX Transient;2;Tight Kit;Drums;Effect preset
+VSTi-FX Transient;3;Soften Picks;Dynamics;Effect preset
