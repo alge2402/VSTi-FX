@@ -1,0 +1,18 @@
+{
+  "name": "VSTi-FX DeEsser",
+  "stateVersion": 1,
+  "componentClassId": "ABCDEF019182FAEB5666785356666473",
+  "controllerClassId": "ABCDEF011234ABCD5666785356666473",
+  "parameters": [
+    {"id": "low_hz", "vst3ParamId": 1050615261, "name": "Band Low", "description": "High-pass edge of the sibilance detector and split band", "unit": "Hz", "normalizedRange": [0, 1], "physicalRange": [1000, 12500], "default": 4500, "automation": true, "scale": "logarithmic", "choices": []},
+    {"id": "high_hz", "vst3ParamId": 915478735, "name": "Band High", "description": "Low-pass edge of the sibilance detector and split band", "unit": "Hz", "normalizedRange": [0, 1], "physicalRange": [1800, 20000], "default": 10500, "automation": true, "scale": "logarithmic", "choices": []},
+    {"id": "threshold_db", "vst3ParamId": 743813330, "name": "Threshold", "description": "Manual detector threshold or automatic sensitivity offset", "unit": "dB", "normalizedRange": [0, 1], "physicalRange": [-65, -2], "default": -29, "automation": true, "scale": "linear", "choices": []},
+    {"id": "range_db", "vst3ParamId": 252859072, "name": "Range", "description": "Maximum gain reduction", "unit": "dB", "normalizedRange": [0, 1], "physicalRange": [0, 30], "default": 10, "automation": true, "scale": "linear", "choices": []},
+    {"id": "attack_ms", "vst3ParamId": 1668579069, "name": "Attack", "description": "Gain reduction onset time constant", "unit": "ms", "normalizedRange": [0, 1], "physicalRange": [0.15, 35], "default": 1.5, "automation": true, "scale": "logarithmic", "choices": []},
+    {"id": "release_ms", "vst3ParamId": 630356190, "name": "Release", "description": "Gain reduction recovery time constant", "unit": "ms", "normalizedRange": [0, 1], "physicalRange": [5, 550], "default": 65, "automation": true, "scale": "logarithmic", "choices": []},
+    {"id": "mode", "vst3ParamId": 3357091, "name": "Processing", "description": "Reduce the whole signal or only the sibilance band", "unit": "", "normalizedRange": [0, 1], "physicalRange": [0, 1], "default": 1, "automation": true, "scale": "enumeration", "choices": ["Broadband", "Split Band"]},
+    {"id": "auto_sensitivity", "vst3ParamId": 1231834127, "name": "Auto Sensitivity", "description": "Adapt the threshold to recent broadband signal level", "unit": "", "normalizedRange": [0, 1], "physicalRange": [0, 1], "default": 0, "automation": true, "scale": "toggle", "choices": ["Off", "On"]},
+    {"id": "listen", "vst3ParamId": 1044975047, "name": "Listen", "description": "Audition the band selected by the detector filters", "unit": "", "normalizedRange": [0, 1], "physicalRange": [0, 1], "default": 0, "automation": true, "scale": "toggle", "choices": ["Off", "On"]},
+    {"id": "bypass", "vst3ParamId": 773352680, "name": "Bypass", "description": "Blend to the input", "unit": "", "normalizedRange": [0, 1], "physicalRange": [0, 1], "default": 0, "automation": true, "scale": "toggle", "choices": ["Off", "On"]}
+  ]
+}

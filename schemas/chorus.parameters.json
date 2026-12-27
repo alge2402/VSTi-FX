@@ -1,0 +1,18 @@
+{
+  "name": "VSTi-FX Chorus",
+  "stateVersion": 1,
+  "componentClassId": "ABCDEF019182FAEB5666785356666368",
+  "controllerClassId": "ABCDEF011234ABCD5666785356666368",
+  "parameters": [
+    {"id": "mode", "vst3ParamId": 3357091, "name": "Mode", "description": "Select the modulation circuit", "unit": "", "normalizedRange": [0, 1], "physicalRange": [0, 6], "default": 0, "automation": true, "scale": "enumeration", "choices": ["Chorus", "Ensemble", "Flanger", "Phaser", "Vibrato", "Tremolo", "Auto-Pan"]},
+    {"id": "wave", "vst3ParamId": 3642105, "name": "LFO Shape", "description": "Shape of the modulation oscillator", "unit": "", "normalizedRange": [0, 1], "physicalRange": [0, 4], "default": 0, "automation": true, "scale": "enumeration", "choices": ["Sine", "Triangle", "Ramp Up", "Ramp Down", "Square"]},
+    {"id": "rate_hz", "vst3ParamId": 983464145, "name": "Rate", "description": "Free-running LFO frequency", "unit": "Hz", "normalizedRange": [0, 1], "physicalRange": [0.03, 20], "default": 0.65, "automation": true, "scale": "logarithmic", "choices": []},
+    {"id": "depth_pct", "vst3ParamId": 1462014309, "name": "Depth", "description": "Modulation excursion", "unit": "%", "normalizedRange": [0, 1], "physicalRange": [0, 100], "default": 45, "automation": true, "scale": "linear", "choices": []},
+    {"id": "feedback_pct", "vst3ParamId": 422019367, "name": "Feedback", "description": "Signed regeneration for flanger and phaser", "unit": "%", "normalizedRange": [0, 1], "physicalRange": [-85, 85], "default": 0, "automation": true, "scale": "linear", "choices": []},
+    {"id": "phase_deg", "vst3ParamId": 1721796418, "name": "Stereo Phase", "description": "Right channel phase offset", "unit": "deg", "normalizedRange": [0, 1], "physicalRange": [0, 180], "default": 90, "automation": true, "scale": "linear", "choices": []},
+    {"id": "sync", "vst3ParamId": 3545755, "name": "Tempo Sync", "description": "Derive LFO rate from the host tempo", "unit": "", "normalizedRange": [0, 1], "physicalRange": [0, 1], "default": 0, "automation": true, "scale": "toggle", "choices": ["Off", "On"]},
+    {"id": "division", "vst3ParamId": 364720301, "name": "LFO Period", "description": "Musical period used in Tempo Sync", "unit": "", "normalizedRange": [0, 1], "physicalRange": [0, 7], "default": 3, "automation": true, "scale": "enumeration", "choices": ["1/16", "1/8", "1/8 Dotted", "1/4", "1/4 Dotted", "1/2", "1 Bar (4/4)", "2 Bars (4/4)"]},
+    {"id": "mix_pct", "vst3ParamId": 1073477758, "name": "Mix", "description": "Blend the effect against the input", "unit": "%", "normalizedRange": [0, 1], "physicalRange": [0, 100], "default": 50, "automation": true, "scale": "linear", "choices": []},
+    {"id": "bypass", "vst3ParamId": 773352680, "name": "Bypass", "description": "Blend to the input", "unit": "", "normalizedRange": [0, 1], "physicalRange": [0, 1], "default": 0, "automation": true, "scale": "toggle", "choices": ["Off", "On"]}
+  ]
+}

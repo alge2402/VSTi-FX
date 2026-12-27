@@ -1,0 +1,24 @@
+{
+  "name": "VSTi-FX Filter",
+  "stateVersion": 1,
+  "componentClassId": "ABCDEF019182FAEB566678535666666C",
+  "controllerClassId": "ABCDEF011234ABCD566678535666666C",
+  "parameters": [
+    {"id": "mode", "vst3ParamId": 3357091, "name": "Mode", "description": "Filter topology", "unit": "", "normalizedRange": [0, 1], "physicalRange": [0, 4], "default": 0, "automation": true, "scale": "enumeration", "choices": ["Low-Pass", "High-Pass", "Band-Pass", "Notch", "Comb"]},
+    {"id": "model", "vst3ParamId": 104069929, "name": "Model", "description": "Select clean, soft saturation or stronger inter-stage saturation", "unit": "", "normalizedRange": [0, 1], "physicalRange": [0, 2], "default": 0, "automation": true, "scale": "enumeration", "choices": ["Clean", "Warm", "Driven"]},
+    {"id": "stages", "vst3ParamId": 1254989109, "name": "Slope", "description": "Number of cascaded sections outside Comb mode", "unit": "", "normalizedRange": [0, 1], "physicalRange": [0, 3], "default": 0, "automation": true, "scale": "enumeration", "choices": ["1 × 12 dB", "2 × 12 dB", "3 × 12 dB", "4 × 12 dB"]},
+    {"id": "cutoff_hz", "vst3ParamId": 199910052, "name": "Cutoff", "description": "Corner, center or comb-notch spacing", "unit": "Hz", "normalizedRange": [0, 1], "physicalRange": [20, 20000], "default": 1800, "automation": true, "scale": "logarithmic", "choices": []},
+    {"id": "q", "vst3ParamId": 113, "name": "Resonance", "description": "Filter Q or comb notch depth", "unit": "", "normalizedRange": [0, 1], "physicalRange": [0.25, 9], "default": 0.7071068, "automation": true, "scale": "logarithmic", "choices": []},
+    {"id": "drive_db", "vst3ParamId": 1549202259, "name": "Drive", "description": "Gain before the filter circuit", "unit": "dB", "normalizedRange": [0, 1], "physicalRange": [0, 24], "default": 0, "automation": true, "scale": "linear", "choices": []},
+    {"id": "wave", "vst3ParamId": 3642105, "name": "LFO Shape", "description": "Shape of the cutoff oscillator", "unit": "", "normalizedRange": [0, 1], "physicalRange": [0, 4], "default": 0, "automation": true, "scale": "enumeration", "choices": ["Sine", "Triangle", "Ramp Up", "Ramp Down", "Square"]},
+    {"id": "rate_hz", "vst3ParamId": 983464145, "name": "LFO Rate", "description": "Free-running modulation rate", "unit": "Hz", "normalizedRange": [0, 1], "physicalRange": [0.03, 20], "default": 0.7, "automation": true, "scale": "logarithmic", "choices": []},
+    {"id": "sync", "vst3ParamId": 3545755, "name": "Tempo Sync", "description": "Derive LFO rate from the host tempo", "unit": "", "normalizedRange": [0, 1], "physicalRange": [0, 1], "default": 0, "automation": true, "scale": "toggle", "choices": ["Off", "On"]},
+    {"id": "division", "vst3ParamId": 364720301, "name": "LFO Period", "description": "Musical period used in Tempo Sync", "unit": "", "normalizedRange": [0, 1], "physicalRange": [0, 7], "default": 3, "automation": true, "scale": "enumeration", "choices": ["1/16", "1/8", "1/8 Dotted", "1/4", "1/4 Dotted", "1/2", "1 Bar (4/4)", "2 Bars (4/4)"]},
+    {"id": "lfo_oct", "vst3ParamId": 91773974, "name": "LFO Depth", "description": "Bipolar cutoff shift", "unit": "oct", "normalizedRange": [0, 1], "physicalRange": [0, 4], "default": 0, "automation": true, "scale": "linear", "choices": []},
+    {"id": "env_oct", "vst3ParamId": 557197006, "name": "Envelope Depth", "description": "Cutoff shift at a loud input level", "unit": "oct", "normalizedRange": [0, 1], "physicalRange": [-4, 4], "default": 0, "automation": true, "scale": "linear", "choices": []},
+    {"id": "attack_ms", "vst3ParamId": 1668579069, "name": "Env Attack", "description": "Envelope follower attack", "unit": "ms", "normalizedRange": [0, 1], "physicalRange": [0.3, 250], "default": 5, "automation": true, "scale": "logarithmic", "choices": []},
+    {"id": "release_ms", "vst3ParamId": 630356190, "name": "Env Release", "description": "Envelope follower release", "unit": "ms", "normalizedRange": [0, 1], "physicalRange": [4, 2000], "default": 90, "automation": true, "scale": "logarithmic", "choices": []},
+    {"id": "mix_pct", "vst3ParamId": 1073477758, "name": "Mix", "description": "Blend filtered and direct signal", "unit": "%", "normalizedRange": [0, 1], "physicalRange": [0, 100], "default": 100, "automation": true, "scale": "linear", "choices": []},
+    {"id": "bypass", "vst3ParamId": 773352680, "name": "Bypass", "description": "Blend to the input", "unit": "", "normalizedRange": [0, 1], "physicalRange": [0, 1], "default": 0, "automation": true, "scale": "toggle", "choices": ["Off", "On"]}
+  ]
+}

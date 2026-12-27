@@ -1,0 +1,19 @@
+{
+  "name": "VSTi-FX Stereo",
+  "stateVersion": 1,
+  "componentClassId": "ABCDEF019182FAEB5666785356667372",
+  "controllerClassId": "ABCDEF011234ABCD5666785356667372",
+  "parameters": [
+    {"id": "width_pct", "vst3ParamId": 2096282344, "name": "Width", "description": "Scale the side component while preserving mid gain", "unit": "%", "normalizedRange": [0, 1], "physicalRange": [0, 200], "default": 100, "automation": true, "scale": "linear", "choices": []},
+    {"id": "balance_pct", "vst3ParamId": 1646952702, "name": "Balance", "description": "Attenuate left or right to adjust balance", "unit": "%", "normalizedRange": [0, 1], "physicalRange": [-100, 100], "default": 0, "automation": true, "scale": "linear", "choices": []},
+    {"id": "mid_db", "vst3ParamId": 1073137109, "name": "Mid Gain", "description": "Trim the mid component", "unit": "dB", "normalizedRange": [0, 1], "physicalRange": [-24, 18], "default": 0, "automation": true, "scale": "linear", "choices": []},
+    {"id": "side_db", "vst3ParamId": 2085224550, "name": "Side Gain", "description": "Trim the side component", "unit": "dB", "normalizedRange": [0, 1], "physicalRange": [-24, 18], "default": 0, "automation": true, "scale": "linear", "choices": []},
+    {"id": "bass_crossover_hz", "vst3ParamId": 1733917053, "name": "Bass Crossover", "description": "Frequency of the bass mono crossover", "unit": "Hz", "normalizedRange": [0, 1], "physicalRange": [30, 600], "default": 125, "automation": true, "scale": "logarithmic", "choices": []},
+    {"id": "audit", "vst3ParamId": 93166555, "name": "Monitor", "description": "Hear the stereo image, mono sum, or only the side component", "unit": "", "normalizedRange": [0, 1], "physicalRange": [0, 2], "default": 0, "automation": true, "scale": "enumeration", "choices": ["Stereo", "Mono", "Side"]},
+    {"id": "bass_mono", "vst3ParamId": 731668547, "name": "Bass Mono", "description": "Remove side signal below the crossover", "unit": "", "normalizedRange": [0, 1], "physicalRange": [0, 1], "default": 0, "automation": true, "scale": "toggle", "choices": ["Off", "On"]},
+    {"id": "swap", "vst3ParamId": 3543443, "name": "Swap L/R", "description": "Swap the input channels", "unit": "", "normalizedRange": [0, 1], "physicalRange": [0, 1], "default": 0, "automation": true, "scale": "toggle", "choices": ["Off", "On"]},
+    {"id": "invert_left", "vst3ParamId": 916696784, "name": "Invert Left", "description": "Reverse the polarity of the left channel", "unit": "", "normalizedRange": [0, 1], "physicalRange": [0, 1], "default": 0, "automation": true, "scale": "toggle", "choices": ["Off", "On"]},
+    {"id": "invert_right", "vst3ParamId": 505973875, "name": "Invert Right", "description": "Reverse the polarity of the right channel", "unit": "", "normalizedRange": [0, 1], "physicalRange": [0, 1], "default": 0, "automation": true, "scale": "toggle", "choices": ["Off", "On"]},
+    {"id": "bypass", "vst3ParamId": 773352680, "name": "Bypass", "description": "Pass dry audio with a crossfade", "unit": "", "normalizedRange": [0, 1], "physicalRange": [0, 1], "default": 0, "automation": true, "scale": "toggle", "choices": ["Off", "On"]}
+  ]
+}

@@ -1,0 +1,10 @@
+find_package(Threads REQUIRED)
+add_executable(vstifx_core_tests CoreTests.cpp)
+target_link_libraries(vstifx_core_tests PRIVATE vstifx_core Threads::Threads)
+add_test(NAME vstifx.core COMMAND vstifx_core_tests)
+
+if(VSTIFX_WITH_JUCE)
+    add_executable(vstifx_gui_tests GuiTests.cpp)
+    target_link_libraries(vstifx_gui_tests PRIVATE vstifx_gui juce::juce_gui_basics)
+    add_test(NAME vstifx.gui.theme COMMAND vstifx_gui_tests)
+endif()

@@ -1,0 +1,38 @@
+<!doctype html><html lang="de"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Schnellstart · VSTi-FX 0.3.0</title><style>
+:root{color:#152a40;background:#edf3f4;font:16px/1.58 system-ui,sans-serif}
+body{max-width:71rem;margin:0 auto;background:white}
+header{background:#152a40;color:#fff;padding:3rem clamp(1.25rem,5vw,4rem)}
+header p{margin:0;color:#a6e2d4;font-weight:650;letter-spacing:.04em}
+h1{font-size:clamp(2rem,4vw,3.8rem);line-height:1.04;margin:.48em 0 .1em}
+main{padding:1.6rem clamp(1.25rem,5vw,4rem) 4rem}
+nav ol{columns:2;column-gap:2.5rem;padding-left:1.25rem}
+a{color:#12685f;text-decoration-thickness:.095em;text-underline-offset:.18em}
+h2{font-size:1.65rem;line-height:1.2;color:#12685f;margin:2.5rem 0 1rem}
+img{max-width:100%;height:auto;display:block;border:1px solid #d5e0e5;border-radius:.32rem}
+figure{margin:1rem 0} figcaption{color:#4a5f71;font-size:.92em;margin-top:.4rem}
+.table{overflow:auto} table{width:100%;border-collapse:collapse;font-size:.88rem}
+th{background:#152a40;color:white;text-align:left} td,th{padding:.52rem .62rem;vertical-align:top}
+tbody tr:nth-child(even){background:#eaf3f2}
+code{font-size:.92em;overflow-wrap:anywhere}
+@media(max-width:700px){nav ol{columns:1}}
+@media print{body,main{max-width:none;padding:0} header{background:white;color:#152a40;padding:0}header p{color:#12685f}}
+</style><body>
+<header><p>VSTi-FX 0.3.0 / DE</p><h1>Schnellstart</h1></header>
+<main><nav aria-label="Inhaltsverzeichnis"><h2>Inhaltsverzeichnis</h2><ol>
+<li><a href="#step-1">Windows-Erstinstallation</a></li>
+<li><a href="#step-2">Ubuntu-Erstinstallation</a></li>
+<li><a href="#step-3">Portable-Installation</a></li>
+<li><a href="#step-4">Plugin-Scan in OpenDAW</a></li>
+<li><a href="#step-5">Plugin-Scan in Mixcraft</a></li>
+<li><a href="#first-effect">Ersten Effekt verwenden</a></li>
+</ol></nav>
+<section><h2 id="step-1">Windows-Erstinstallation</h2><p>Speichere deine Projekte und schließe alle VST3-Hosts. Starte VSTi-FX-0.3.0-Windows-x64-Setup.exe, wähle Deutsch oder Englisch und bestätige den DAW-Hinweis. Das Standardziel ist C:\Program Files\Common Files\VST3\VSTi-FX. Ein eigenes Ziel muss ein lokaler Ordner namens VSTi-FX sein. Wähle die benötigten Plugins aus. Alle 18 sind vorausgewählt. Auf der Abschlussseite kannst du das Handbuch öffnen. Starte danach deinen Host und scanne VST3 neu.</p></section>
+<section><h2 id="step-2">Ubuntu-Erstinstallation</h2><p>Öffne im Downloadordner ein Terminal. Installiere mit sudo apt install ./VSTi-FX-0.3.0-Linux-x86_64.deb. Die Bundles liegen unter /usr/lib/vst3/VSTi-FX/. Die HTML- und PDF-Handbücher findest du unter /usr/share/doc/vsti-fx/. Starte den Host mit deinem normalen Konto und scanne den VST3-Pfad neu.</p></section>
+<section><h2 id="step-3">Portable-Installation</h2><p>Entpacke unter Windows das ZIP in einen vom Host gescannten VST3-Pfad oder füge den entpackten Ordner im Host hinzu, sofern er benutzerdefinierte Pfade unterstützt. Unter Ubuntu erstelle beispielsweise ~/.vst3 und entpacke mit tar -xzf VSTi-FX-0.3.0-Linux-x86_64-Portable.tar.gz -C ~/.vst3. Belasse jedes .vst3-Bundle als vollständiges Verzeichnis. Verwende pro Host nur eine Kopie je Class-ID. Öffne Documentation im entpackten VSTi-FX-Ordner.</p></section>
+<section><h2 id="step-4">Plugin-Scan in OpenDAW</h2><p>Öffne in OpenDAW 1.0.1 Final den VST3-Browser und starte den Scan. Suche in der Effektliste nach VSTi-FX. Füge zum Test ein Plugin in einen FX-Slot ein, öffne seinen Editor und spiele ein Signal ab. Fehlt ein Plugin, prüfe Suchpfad, Version und doppelte Class-IDs. Teste Ubuntu-Editoren lokal. Die Remote-Bildübertragung vom Ubuntu-Worker ist als OpenDAW-Befund offen.</p></section>
+<section><h2 id="step-5">Plugin-Scan in Mixcraft</h2><p>Öffne in Mixcraft 10.6 die Plugin-Einstellungen und lasse die VST3-Effekte erneut scannen. Mit dem Standardpfad sollte Mixcraft die Bundles automatisch erkennen. Wähle den gewünschten Effekt in der FX-Liste einer Spur aus und öffne den Editor. Prüfe bei einem fehlenden Effekt auch, ob Mixcraft ihn deaktiviert oder beim früheren Scan zurückgewiesen hat.</p></section>
+<section><h2 id="first-effect">Ersten Effekt verwenden</h2><p>Wähle Equalizer im FX-Slot. Starte mit Flat. Senke einen Bereich im Bell-Band leicht ab und vergleiche mit Bypass. Speichere dein Projekt. Nutze Export für ein separates Preset.</p>
+<p><a href="../Manual/DE/VSTi-FX-0.3.0-Benutzerhandbuch-DE.html">Benutzerhandbuch</a> · <a href="../ParameterReference/VSTi-FX-0.3.0-Parameterreferenz-DE.html">Parameterreferenz</a></p></section>
+</main></body></html>

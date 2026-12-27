@@ -1,0 +1,16 @@
+{
+  "name": "VSTi-FX Oscilloscope",
+  "stateVersion": 1,
+  "componentClassId": "ABCDEF019182FAEB5666785356666F73",
+  "controllerClassId": "ABCDEF011234ABCD5666785356666F73",
+  "parameters": [
+    {"id": "duration_ms", "vst3ParamId": 1669418033, "name": "Time Basis", "description": "Duration across the plot", "unit": "ms", "normalizedRange": [0, 1], "physicalRange": [0.5, 500], "default": 20, "automation": true, "scale": "logarithmic", "choices": []},
+    {"id": "channels", "vst3ParamId": 1432626128, "name": "Channels", "description": "Overlay, compare, or isolate channels", "unit": "", "normalizedRange": [0, 1], "physicalRange": [0, 4], "default": 0, "automation": true, "scale": "enumeration", "choices": ["Stereo Overlay", "Stereo Stacked", "Mid / Side", "Left", "Right"]},
+    {"id": "trigger", "vst3ParamId": 1087591864, "name": "Trigger", "description": "Free running, trigger with fallback, or trigger only", "unit": "", "normalizedRange": [0, 1], "physicalRange": [0, 2], "default": 1, "automation": true, "scale": "enumeration", "choices": ["Free", "Auto", "Normal"]},
+    {"id": "trigger_source", "vst3ParamId": 361476226, "name": "Trigger Source", "description": "Channel used for edge detection", "unit": "", "normalizedRange": [0, 1], "physicalRange": [0, 2], "default": 0, "automation": true, "scale": "enumeration", "choices": ["Left", "Right", "Mid"]},
+    {"id": "trigger_edge", "vst3ParamId": 375366628, "name": "Trigger Edge", "description": "Crossing direction", "unit": "", "normalizedRange": [0, 1], "physicalRange": [0, 1], "default": 0, "automation": true, "scale": "enumeration", "choices": ["Rising", "Falling"]},
+    {"id": "trigger_level", "vst3ParamId": 905456189, "name": "Trigger Level", "description": "Amplitude threshold for edge detection", "unit": "", "normalizedRange": [0, 1], "physicalRange": [-1, 1], "default": 0, "automation": true, "scale": "linear", "choices": []},
+    {"id": "display_gain_db", "vst3ParamId": 899407553, "name": "Display Gain", "description": "Scale the waveform on screen", "unit": "dB", "normalizedRange": [0, 1], "physicalRange": [-18, 30], "default": 0, "automation": true, "scale": "linear", "choices": []},
+    {"id": "freeze", "vst3ParamId": 881080983, "name": "Freeze", "description": "Hold the most recent complete trace", "unit": "", "normalizedRange": [0, 1], "physicalRange": [0, 1], "default": 0, "automation": true, "scale": "toggle", "choices": ["Off", "On"]}
+  ]
+}

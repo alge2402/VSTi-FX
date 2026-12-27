@@ -1,0 +1,18 @@
+{
+  "name": "VSTi-FX Pitch",
+  "stateVersion": 1,
+  "componentClassId": "ABCDEF019182FAEB5666785356667074",
+  "controllerClassId": "ABCDEF011234ABCD5666785356667074",
+  "parameters": [
+    {"id": "scale", "vst3ParamId": 109250890, "name": "Scale", "description": "Allowed target intervals for automatic correction", "unit": "", "normalizedRange": [0, 1], "physicalRange": [0, 4], "default": 0, "automation": true, "scale": "enumeration", "choices": ["Chromatic", "Major", "Natural Minor", "Major Pentatonic", "Minor Pentatonic"]},
+    {"id": "root", "vst3ParamId": 3506402, "name": "Key", "description": "Root note of the chosen scale", "unit": "", "normalizedRange": [0, 1], "physicalRange": [0, 11], "default": 0, "automation": true, "scale": "enumeration", "choices": ["C", "C#", "D", "D#", "E", "F", "F#", "G", "G#", "A", "A#", "B"]},
+    {"id": "strength_pct", "vst3ParamId": 1801332707, "name": "Correction", "description": "Blend pitch correction relative to the target note", "unit": "%", "normalizedRange": [0, 1], "physicalRange": [0, 100], "default": 100, "automation": true, "scale": "linear", "choices": []},
+    {"id": "retune_ms", "vst3ParamId": 1216836026, "name": "Retune Speed", "description": "Time constant for correction", "unit": "ms", "normalizedRange": [0, 1], "physicalRange": [2, 450], "default": 45, "automation": true, "scale": "logarithmic", "choices": []},
+    {"id": "humanize_pct", "vst3ParamId": 150933929, "name": "Humanize", "description": "Retain more variation on stable notes", "unit": "%", "normalizedRange": [0, 1], "physicalRange": [0, 100], "default": 25, "automation": true, "scale": "linear", "choices": []},
+    {"id": "shift_st", "vst3ParamId": 1622122302, "name": "Pitch Shift", "description": "Transpose the corrected or uncorrected signal", "unit": "st", "normalizedRange": [0, 1], "physicalRange": [-12, 12], "default": 0, "automation": true, "scale": "linear", "choices": []},
+    {"id": "formants_pct", "vst3ParamId": 1836848722, "name": "Preserve Formants", "description": "Keep more of the spectral envelope in its original frequency region", "unit": "%", "normalizedRange": [0, 1], "physicalRange": [0, 100], "default": 70, "automation": true, "scale": "linear", "choices": []},
+    {"id": "quality", "vst3ParamId": 651215103, "name": "Quality", "description": "Select by host render mode or force realtime / high quality", "unit": "", "normalizedRange": [0, 1], "physicalRange": [0, 2], "default": 0, "automation": false, "scale": "enumeration", "choices": ["Host Auto", "Realtime", "High Quality"]},
+    {"id": "mix_pct", "vst3ParamId": 1073477758, "name": "Mix", "description": "Blend timing-aligned direct and shifted paths", "unit": "%", "normalizedRange": [0, 1], "physicalRange": [0, 100], "default": 100, "automation": true, "scale": "linear", "choices": []},
+    {"id": "bypass", "vst3ParamId": 773352680, "name": "Bypass", "description": "Blend to latency-compensated input", "unit": "", "normalizedRange": [0, 1], "physicalRange": [0, 1], "default": 0, "automation": true, "scale": "toggle", "choices": ["Off", "On"]}
+  ]
+}

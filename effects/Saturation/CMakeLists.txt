@@ -1,0 +1,5 @@
+vstifx_effect(Saturation Vfst Distortion)
+target_link_libraries(VSTiFXSaturation PRIVATE juce::juce_dsp)
+if(BUILD_TESTING)
+    vstifx_dsp_test(Saturation)
+endif()

@@ -1,0 +1,17 @@
+{
+  "name": "VSTi-FX Limiter",
+  "stateVersion": 1,
+  "componentClassId": "ABCDEF019182FAEB5666785356666C6D",
+  "controllerClassId": "ABCDEF011234ABCD5666785356666C6D",
+  "parameters": [
+    {"id": "ceiling_db", "vst3ParamId": 491661120, "name": "Ceiling", "description": "Output limit relative to full scale", "unit": "dB", "normalizedRange": [0, 1], "physicalRange": [-24, 0], "default": -1, "automation": true, "scale": "linear", "choices": []},
+    {"id": "input_db", "vst3ParamId": 470715667, "name": "Input Gain", "description": "Drive into the limiting detector", "unit": "dB", "normalizedRange": [0, 1], "physicalRange": [-24, 36], "default": 0, "automation": true, "scale": "linear", "choices": []},
+    {"id": "lookahead_ms", "vst3ParamId": 1044844675, "name": "Lookahead", "description": "How far the detector looks ahead within the fixed delay budget", "unit": "ms", "normalizedRange": [0, 1], "physicalRange": [0, 20], "default": 5, "automation": true, "scale": "linear", "choices": []},
+    {"id": "release_ms", "vst3ParamId": 630356190, "name": "Release", "description": "Gain recovery time constant", "unit": "ms", "normalizedRange": [0, 1], "physicalRange": [10, 1000], "default": 110, "automation": true, "scale": "logarithmic", "choices": []},
+    {"id": "mode", "vst3ParamId": 3357091, "name": "Mode", "description": "Use sample peaks or intersample estimates", "unit": "", "normalizedRange": [0, 1], "physicalRange": [0, 1], "default": 1, "automation": true, "scale": "enumeration", "choices": ["Sample Peak", "True Peak"]},
+    {"id": "oversampling", "vst3ParamId": 1420097723, "name": "Oversampling", "description": "Polyphase interpolation factor of the true-peak detector", "unit": "", "normalizedRange": [0, 1], "physicalRange": [0, 2], "default": 1, "automation": true, "scale": "enumeration", "choices": ["2x", "4x", "8x"]},
+    {"id": "auto_release", "vst3ParamId": 1062833527, "name": "Auto Release", "description": "Vary release according to gain reduction", "unit": "", "normalizedRange": [0, 1], "physicalRange": [0, 1], "default": 0, "automation": true, "scale": "toggle", "choices": ["Off", "On"]},
+    {"id": "stereo_link_pct", "vst3ParamId": 864555907, "name": "Stereo Link", "description": "Share attenuation across stereo channels", "unit": "%", "normalizedRange": [0, 1], "physicalRange": [0, 100], "default": 100, "automation": true, "scale": "linear", "choices": []},
+    {"id": "bypass", "vst3ParamId": 773352680, "name": "Bypass", "description": "Pass latency-aligned dry audio", "unit": "", "normalizedRange": [0, 1], "physicalRange": [0, 1], "default": 0, "automation": true, "scale": "toggle", "choices": ["Off", "On"]}
+  ]
+}

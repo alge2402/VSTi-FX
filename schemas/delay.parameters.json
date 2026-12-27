@@ -1,0 +1,24 @@
+{
+  "name": "VSTi-FX Delay",
+  "stateVersion": 1,
+  "componentClassId": "ABCDEF019182FAEB5666785356666479",
+  "controllerClassId": "ABCDEF011234ABCD5666785356666479",
+  "parameters": [
+    {"id": "routing", "vst3ParamId": 1385652422, "name": "Routing", "description": "Route repeats through mono, stereo or alternating channels", "unit": "", "normalizedRange": [0, 1], "physicalRange": [0, 2], "default": 1, "automation": true, "scale": "enumeration", "choices": ["Mono", "Stereo", "Ping-Pong"]},
+    {"id": "model", "vst3ParamId": 104069929, "name": "Model", "description": "Crossfade digital delay heads or glide a tape-style head", "unit": "", "normalizedRange": [0, 1], "physicalRange": [0, 1], "default": 0, "automation": true, "scale": "enumeration", "choices": ["Digital", "Tape"]},
+    {"id": "sync", "vst3ParamId": 3545755, "name": "Tempo Sync", "description": "Calculate repeat time using the host tempo", "unit": "", "normalizedRange": [0, 1], "physicalRange": [0, 1], "default": 0, "automation": true, "scale": "toggle", "choices": ["Off", "On"]},
+    {"id": "time_ms", "vst3ParamId": 833556568, "name": "Time", "description": "Delay time when tempo sync is disabled", "unit": "ms", "normalizedRange": [0, 1], "physicalRange": [1, 4000], "default": 375, "automation": true, "scale": "logarithmic", "choices": []},
+    {"id": "division", "vst3ParamId": 364720301, "name": "Division", "description": "Host tempo division of the repeats", "unit": "", "normalizedRange": [0, 1], "physicalRange": [0, 7], "default": 5, "automation": true, "scale": "enumeration", "choices": ["1/32", "1/16", "1/8 Triplet", "1/8", "1/8 Dotted", "1/4", "1/2", "1/1"]},
+    {"id": "spread_pct", "vst3ParamId": 1732108309, "name": "Time Spread", "description": "Offset right delay time relative to left in stereo mode", "unit": "%", "normalizedRange": [0, 1], "physicalRange": [-50, 50], "default": 0, "automation": true, "scale": "linear", "choices": []},
+    {"id": "feedback_pct", "vst3ParamId": 422019367, "name": "Feedback", "description": "Amount of signal sent round the delay loop", "unit": "%", "normalizedRange": [0, 1], "physicalRange": [0, 96], "default": 36, "automation": true, "scale": "linear", "choices": []},
+    {"id": "cross_pct", "vst3ParamId": 1397708898, "name": "Cross-Feedback", "description": "Fraction of feedback routed to the other channel", "unit": "%", "normalizedRange": [0, 1], "physicalRange": [0, 100], "default": 0, "automation": true, "scale": "linear", "choices": []},
+    {"id": "low_cut_hz", "vst3ParamId": 1935303546, "name": "Low Cut", "description": "High-pass filter in the delay feedback", "unit": "Hz", "normalizedRange": [0, 1], "physicalRange": [20, 2000], "default": 20, "automation": true, "scale": "logarithmic", "choices": []},
+    {"id": "high_cut_hz", "vst3ParamId": 1527879020, "name": "High Cut", "description": "Low-pass filter in the delay feedback", "unit": "Hz", "normalizedRange": [0, 1], "physicalRange": [300, 20000], "default": 20000, "automation": true, "scale": "logarithmic", "choices": []},
+    {"id": "modulation_pct", "vst3ParamId": 1764640670, "name": "Modulation", "description": "Delay time modulation depth", "unit": "%", "normalizedRange": [0, 1], "physicalRange": [0, 100], "default": 0, "automation": true, "scale": "linear", "choices": []},
+    {"id": "mod_rate_hz", "vst3ParamId": 52536468, "name": "Mod Rate", "description": "Delay modulation frequency", "unit": "Hz", "normalizedRange": [0, 1], "physicalRange": [0.05, 5], "default": 0.4, "automation": true, "scale": "logarithmic", "choices": []},
+    {"id": "ducking_db", "vst3ParamId": 833699828, "name": "Ducking", "description": "Attenuate repeats during the dry signal", "unit": "dB", "normalizedRange": [0, 1], "physicalRange": [0, 24], "default": 0, "automation": true, "scale": "linear", "choices": []},
+    {"id": "mix_pct", "vst3ParamId": 1073477758, "name": "Dry/Wet", "description": "Blend dry signal with repeats", "unit": "%", "normalizedRange": [0, 1], "physicalRange": [0, 100], "default": 22, "automation": true, "scale": "linear", "choices": []},
+    {"id": "freeze", "vst3ParamId": 881080983, "name": "Freeze", "description": "Mute new input and recirculate the stored echoes", "unit": "", "normalizedRange": [0, 1], "physicalRange": [0, 1], "default": 0, "automation": true, "scale": "toggle", "choices": ["Off", "On"]},
+    {"id": "bypass", "vst3ParamId": 773352680, "name": "Bypass", "description": "Pass dry audio with a short crossfade", "unit": "", "normalizedRange": [0, 1], "physicalRange": [0, 1], "default": 0, "automation": true, "scale": "toggle", "choices": ["Off", "On"]}
+  ]
+}

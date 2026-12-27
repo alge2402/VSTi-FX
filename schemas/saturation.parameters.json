@@ -1,0 +1,18 @@
+{
+  "name": "VSTi-FX Saturation",
+  "stateVersion": 1,
+  "componentClassId": "ABCDEF019182FAEB5666785356667374",
+  "controllerClassId": "ABCDEF011234ABCD5666785356667374",
+  "parameters": [
+    {"id": "model", "vst3ParamId": 104069929, "name": "Model", "description": "Select the nonlinear transfer curve", "unit": "", "normalizedRange": [0, 1], "physicalRange": [0, 5], "default": 0, "automation": true, "scale": "enumeration", "choices": ["Tube", "Tape", "Transistor", "Soft Clip", "Hard Clip", "Waveshape"]},
+    {"id": "input_db", "vst3ParamId": 470715667, "name": "Input Gain", "description": "Trim before the drive stage", "unit": "dB", "normalizedRange": [0, 1], "physicalRange": [-24, 24], "default": 0, "automation": true, "scale": "linear", "choices": []},
+    {"id": "drive_db", "vst3ParamId": 1549202259, "name": "Drive", "description": "Level feeding the nonlinear curve", "unit": "dB", "normalizedRange": [0, 1], "physicalRange": [-6, 36], "default": 6, "automation": true, "scale": "linear", "choices": []},
+    {"id": "bias", "vst3ParamId": 3023545, "name": "Bias", "description": "Offset the curve and change harmonic symmetry", "unit": "", "normalizedRange": [0, 1], "physicalRange": [-0.6, 0.6], "default": 0, "automation": true, "scale": "linear", "choices": []},
+    {"id": "tone_hz", "vst3ParamId": 1006254847, "name": "Tone", "description": "Low-pass corner frequency of the coloured path", "unit": "Hz", "normalizedRange": [0, 1], "physicalRange": [650, 20000], "default": 17500, "automation": true, "scale": "logarithmic", "choices": []},
+    {"id": "output_db", "vst3ParamId": 28191868, "name": "Output Gain", "description": "Trim after dry and wet signals are combined", "unit": "dB", "normalizedRange": [0, 1], "physicalRange": [-24, 24], "default": 0, "automation": true, "scale": "linear", "choices": []},
+    {"id": "mix_pct", "vst3ParamId": 1073477758, "name": "Dry/Wet", "description": "Blend the distorted and latency-aligned dry signals", "unit": "%", "normalizedRange": [0, 1], "physicalRange": [0, 100], "default": 100, "automation": true, "scale": "linear", "choices": []},
+    {"id": "oversampling", "vst3ParamId": 1420097723, "name": "Oversampling", "description": "Run the nonlinear processor at a multiple of the host sample rate", "unit": "", "normalizedRange": [0, 1], "physicalRange": [0, 3], "default": 2, "automation": true, "scale": "enumeration", "choices": ["Off", "2x", "4x", "8x"]},
+    {"id": "compensate", "vst3ParamId": 1414150455, "name": "Auto Gain", "description": "Apply approximate drive-dependent make-down gain", "unit": "", "normalizedRange": [0, 1], "physicalRange": [0, 1], "default": 0, "automation": true, "scale": "toggle", "choices": ["Off", "On"]},
+    {"id": "bypass", "vst3ParamId": 773352680, "name": "Bypass", "description": "Pass latency-aligned input audio", "unit": "", "normalizedRange": [0, 1], "physicalRange": [0, 1], "default": 0, "automation": true, "scale": "toggle", "choices": ["Off", "On"]}
+  ]
+}

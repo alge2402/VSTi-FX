@@ -1,0 +1,16 @@
+{
+  "name": "VSTi-FX Transient",
+  "stateVersion": 1,
+  "componentClassId": "ABCDEF019182FAEB566678535666746E",
+  "controllerClassId": "ABCDEF011234ABCD566678535666746E",
+  "parameters": [
+    {"id": "attack_db", "vst3ParamId": 1668578773, "name": "Attack", "description": "Boost or soften the onset of a sound", "unit": "dB", "normalizedRange": [0, 1], "physicalRange": [-18, 18], "default": 0, "automation": true, "scale": "linear", "choices": []},
+    {"id": "sustain_db", "vst3ParamId": 1312798746, "name": "Sustain", "description": "Raise or lower the part after the onset", "unit": "dB", "normalizedRange": [0, 1], "physicalRange": [-18, 18], "default": 0, "automation": true, "scale": "linear", "choices": []},
+    {"id": "sensitivity_pct", "vst3ParamId": 1599248193, "name": "Sensitivity", "description": "Weigh smaller and quieter onsets more strongly", "unit": "%", "normalizedRange": [0, 1], "physicalRange": [0, 100], "default": 60, "automation": true, "scale": "linear", "choices": []},
+    {"id": "split", "vst3ParamId": 109648666, "name": "Multiband", "description": "Detect and shape the low and high bands independently", "unit": "", "normalizedRange": [0, 1], "physicalRange": [0, 1], "default": 0, "automation": true, "scale": "toggle", "choices": ["Off", "On"]},
+    {"id": "crossover_hz", "vst3ParamId": 926659613, "name": "Crossover", "description": "Two-band split point", "unit": "Hz", "normalizedRange": [0, 1], "physicalRange": [100, 8000], "default": 850, "automation": true, "scale": "logarithmic", "choices": []},
+    {"id": "output_db", "vst3ParamId": 28191868, "name": "Output", "description": "Apply output gain to the processed path", "unit": "dB", "normalizedRange": [0, 1], "physicalRange": [-18, 12], "default": 0, "automation": true, "scale": "linear", "choices": []},
+    {"id": "mix_pct", "vst3ParamId": 1073477758, "name": "Mix", "description": "Blend processed and input signals", "unit": "%", "normalizedRange": [0, 1], "physicalRange": [0, 100], "default": 100, "automation": true, "scale": "linear", "choices": []},
+    {"id": "bypass", "vst3ParamId": 773352680, "name": "Bypass", "description": "Blend to the input", "unit": "", "normalizedRange": [0, 1], "physicalRange": [0, 1], "default": 0, "automation": true, "scale": "toggle", "choices": ["Off", "On"]}
+  ]
+}

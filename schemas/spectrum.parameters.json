@@ -1,0 +1,14 @@
+{
+  "name": "VSTi-FX Spectrum",
+  "stateVersion": 1,
+  "componentClassId": "ABCDEF019182FAEB5666785356667370",
+  "controllerClassId": "ABCDEF011234ABCD5666785356667370",
+  "parameters": [
+    {"id": "fft_size", "vst3ParamId": 1121336748, "name": "FFT Size", "description": "Transform length in samples", "unit": "", "normalizedRange": [0, 1], "physicalRange": [0, 4], "default": 2, "automation": true, "scale": "enumeration", "choices": ["512", "1024", "2048", "4096", "8192"]},
+    {"id": "channels", "vst3ParamId": 1432626128, "name": "Channels", "description": "Display left/right, mid/side or mono sum", "unit": "", "normalizedRange": [0, 1], "physicalRange": [0, 2], "default": 0, "automation": true, "scale": "enumeration", "choices": ["Left / Right", "Mid / Side", "Mid"]},
+    {"id": "smoothing_ms", "vst3ParamId": 1487745617, "name": "Smoothing", "description": "Average recent bin powers", "unit": "ms", "normalizedRange": [0, 1], "physicalRange": [0, 1500], "default": 140, "automation": true, "scale": "linear", "choices": []},
+    {"id": "peak_hold", "vst3ParamId": 554037279, "name": "Peak Hold", "description": "Hold spectral maxima before slow decay", "unit": "", "normalizedRange": [0, 1], "physicalRange": [0, 1], "default": 1, "automation": true, "scale": "toggle", "choices": ["Off", "On"]},
+    {"id": "range_db", "vst3ParamId": 252859072, "name": "Display Range", "description": "Vertical level span", "unit": "dB", "normalizedRange": [0, 1], "physicalRange": [24, 132], "default": 90, "automation": true, "scale": "linear", "choices": []},
+    {"id": "top_db", "vst3ParamId": 1279439784, "name": "Top of Display", "description": "Highest plotted level", "unit": "dBFS", "normalizedRange": [0, 1], "physicalRange": [-30, 18], "default": 3, "automation": true, "scale": "linear", "choices": []}
+  ]
+}

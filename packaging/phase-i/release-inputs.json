@@ -1,0 +1,760 @@
+[
+  {
+    "name": "VSTi-FX Equalizer",
+    "component": "ABCDEF019182FAEB5666785356666571",
+    "controller": "ABCDEF011234ABCD5666785356666571",
+    "parameters": 57,
+    "presets": 3,
+    "windows": {
+      "Contents/Resources/moduleinfo.json": "d114ee17a985762485e04c6f098d352cd1066833f73995d3ffd7dd27fedda1a7",
+      "Contents/x86_64-win/VSTi-FX Equalizer.vst3": "c8dbad9bb96fa36903529de335e6388467c490cb360f8077ae90ae384fc53176"
+    },
+    "linux": {
+      "Contents/Resources/moduleinfo.json": "08ce9ecfc328ddc1f4b1cd0fa3f1e1824d6d8af06651b288d08e0586c39ecfa2",
+      "Contents/x86_64-linux/VSTi-FX Equalizer.so": "fd7d427fddc2f3a86cb4e2512789edc2345e1b0b34d9489a0553d46f2d60c309"
+    },
+    "legacy": [
+      {
+        "Contents/Resources/moduleinfo.json": "1d89652928669914562a22d40922b2278c096c4cb18bd3eb15ae3b533e6a7f30",
+        "Contents/x86_64-win/VSTi-FX Equalizer.vst3": "6c2912592cef668dc71aae784a556f36705345a2d3a5fc9793234737bba47477"
+      },
+      {
+        "Contents/Resources/moduleinfo.json": "1d89652928669914562a22d40922b2278c096c4cb18bd3eb15ae3b533e6a7f30",
+        "Contents/x86_64-win/VSTi-FX Equalizer.vst3": "8095ea7733d8b98bd43f343bfc8b643697f27c0eb068b29dcb580cd3a1f7a46a"
+      }
+    ],
+    "parameterIds": [
+      28191868,
+      1660902415,
+      773352680,
+      1935303751,
+      1935303546,
+      1144292931,
+      1527879225,
+      1527879020,
+      1137817361,
+      280861794,
+      1472891133,
+      280861589,
+      280861441,
+      1810175374,
+      560328934,
+      280891585,
+      1501520284,
+      280891380,
+      280891232,
+      1810176335,
+      1447832615,
+      280921376,
+      1530149435,
+      280921171,
+      280921023,
+      1810177296,
+      187852648,
+      280951167,
+      1558778586,
+      280950962,
+      280950814,
+      1810178257,
+      1075356329,
+      280980958,
+      1587407737,
+      280980753,
+      280980605,
+      1810179218,
+      1962860010,
+      281010749,
+      1616036888,
+      281010544,
+      281010396,
+      1810180179,
+      702880043,
+      281040540,
+      1644666039,
+      281040335,
+      281040187,
+      1810181140,
+      1590383724,
+      281070331,
+      1673295190,
+      281070126,
+      281069978,
+      1810182101,
+      330403757
+    ]
+  },
+  {
+    "name": "VSTi-FX Compressor",
+    "component": "ABCDEF019182FAEB5666785356666370",
+    "controller": "ABCDEF011234ABCD5666785356666370",
+    "parameters": 17,
+    "presets": 3,
+    "windows": {
+      "Contents/Resources/moduleinfo.json": "ba36bc8e9b290deded6f814d8744be3eb3c525308e4964050b17cf6bed15fcf9",
+      "Contents/x86_64-win/VSTi-FX Compressor.vst3": "a58cc5998742f505c756451c2e0c0c6bf89bd1b1524d34e6a84aa671cd222ff5"
+    },
+    "linux": {
+      "Contents/Resources/moduleinfo.json": "5c08a409d2f460094345b2f80cc3a3a69c467e2ea842df9f1ec6da5b2f17dade",
+      "Contents/x86_64-linux/VSTi-FX Compressor.so": "952e9d2e753f4224cd660ef8ce16d07847f8b0c215de45b864e9a95b7b7652de"
+    },
+    "legacy": [
+      {
+        "Contents/Resources/moduleinfo.json": "a243ee316660ec337f2e5bcd543187e1decf2bc4b93ba1361cc4da4c67bd72a5",
+        "Contents/x86_64-win/VSTi-FX Compressor.vst3": "8aae4a8bf8131335530b78691a3944f49c2cd275350618f4fa4ff564bc95f744"
+      },
+      {
+        "Contents/Resources/moduleinfo.json": "a243ee316660ec337f2e5bcd543187e1decf2bc4b93ba1361cc4da4c67bd72a5",
+        "Contents/x86_64-win/juce-host-phases.txt": "3a8707ddf5b7c4c6481ec7c6f625e61b16aad76f28615310c928d9cee2605029",
+        "Contents/x86_64-win/VSTi-FX Compressor.vst3": "e57732dee11d2e808bdf9768f563f2590264d82f903a49f7322005bcf0ed2cc6"
+      }
+    ],
+    "parameterIds": [
+      743813330,
+      108285963,
+      1668579069,
+      630356190,
+      1571715322,
+      1286510452,
+      1044844675,
+      1073477758,
+      864555907,
+      538201442,
+      652718046,
+      1062833527,
+      1048254406,
+      1196016239,
+      852663530,
+      646660758,
+      773352680
+    ]
+  },
+  {
+    "name": "VSTi-FX Limiter",
+    "component": "ABCDEF019182FAEB5666785356666C6D",
+    "controller": "ABCDEF011234ABCD5666785356666C6D",
+    "parameters": 9,
+    "presets": 3,
+    "windows": {
+      "Contents/Resources/moduleinfo.json": "1a9957677202c9bea59cee1bad5fb1a98f053447602939da28915002ad0de483",
+      "Contents/x86_64-win/VSTi-FX Limiter.vst3": "1a543db0d19aa3733387e3a54829ae0e6d78377d591b77837950d86ed202cb86"
+    },
+    "linux": {
+      "Contents/Resources/moduleinfo.json": "3b1be4a30dfc48157251299aaeb705e2e9cee3fa09495cf8af16d02bcc5d08e9",
+      "Contents/x86_64-linux/VSTi-FX Limiter.so": "e00dcc1a8a967bdb6dcc2bcd8dc26f7e1440420a67250d7e7ce68a1f9a6e967e"
+    },
+    "legacy": [
+      {
+        "Contents/Resources/moduleinfo.json": "067aa49ab47d512d53e9ed45550bf3389a31f8a2e6e3a975dd73eb0ad7fb90fb",
+        "Contents/x86_64-win/VSTi-FX Limiter.vst3": "55eb61d35ccf59cc6b088fb677e771f42a2b57f798561ceddaa46d2ee31dad66"
+      },
+      {
+        "Contents/Resources/moduleinfo.json": "067aa49ab47d512d53e9ed45550bf3389a31f8a2e6e3a975dd73eb0ad7fb90fb",
+        "Contents/x86_64-win/VSTi-FX Limiter.vst3": "c27d290fb48863b0b0e81ce9ac5a0663dcf49f5b61638c5dfb260faf39858121"
+      }
+    ],
+    "parameterIds": [
+      491661120,
+      470715667,
+      1044844675,
+      630356190,
+      3357091,
+      1420097723,
+      1062833527,
+      864555907,
+      773352680
+    ]
+  },
+  {
+    "name": "VSTi-FX Ducking",
+    "component": "ABCDEF019182FAEB566678535666646B",
+    "controller": "ABCDEF011234ABCD566678535666646B",
+    "parameters": 35,
+    "presets": 6,
+    "windows": {
+      "Contents/Resources/moduleinfo.json": "1ae484fc562c5655159b8f0ed1eb5d34c72802a41811406e37febe3253bae114",
+      "Contents/x86_64-win/VSTi-FX Ducking.vst3": "7455445a89639969a61631edb54643afa11db969dfbe4f876a0beff9f53d1cb8"
+    },
+    "linux": {
+      "Contents/Resources/moduleinfo.json": "4c1a9cbbe8d5f82009d1f92ceeceef4c55c08fb58c626fd135c48a30b3b04451",
+      "Contents/x86_64-linux/VSTi-FX Ducking.so": "c0764f66ff23f8b70b6ccd85cbe4b67279a69e34604431492a6a2c7a9bae5b0c"
+    },
+    "legacy": [
+      {
+        "Contents/Resources/moduleinfo.json": "19fadb8cd8021fb85d794b7bc9e04ea8f029a5a1c8edfd25b93ab3cac633c0bf",
+        "Contents/x86_64-win/VSTi-FX Ducking.vst3": "2ceae528dff7c77461fe80241f431c052bd3af38d59858359d5883e4f90cd5f4"
+      },
+      {
+        "Contents/Resources/moduleinfo.json": "19fadb8cd8021fb85d794b7bc9e04ea8f029a5a1c8edfd25b93ab3cac633c0bf",
+        "Contents/x86_64-win/VSTi-FX Ducking.vst3": "213ae63df7d4b76a4668709e5c8d9d492febd3b5e916afc716d05e918912ff52"
+      }
+    ],
+    "parameterIds": [
+      3357091,
+      364720301,
+      1780563185,
+      566597860,
+      1721796418,
+      1462014309,
+      1073477758,
+      1668579069,
+      630356190,
+      1363517541,
+      773352680,
+      219424413,
+      219029327,
+      358741457,
+      248053564,
+      247658478,
+      1246245138,
+      276682715,
+      276287629,
+      2133748819,
+      305311866,
+      304916780,
+      873768852,
+      333941017,
+      333545931,
+      1761272533,
+      362570168,
+      362175082,
+      501292566,
+      391199319,
+      390804233,
+      1388796247,
+      419828470,
+      419433384,
+      128816280
+    ]
+  },
+  {
+    "name": "VSTi-FX Reverb",
+    "component": "ABCDEF019182FAEB5666785356667262",
+    "controller": "ABCDEF011234ABCD5666785356667262",
+    "parameters": 13,
+    "presets": 4,
+    "windows": {
+      "Contents/Resources/moduleinfo.json": "6b1fa0b1dc1e186413ecb7fe96932455fa1587eaeb830cda1f6d9de084c3d5f3",
+      "Contents/x86_64-win/VSTi-FX Reverb.vst3": "e9f3faa17fe1900dba2178312e48f1d856a8e46d775814a2f90cfb8387545832"
+    },
+    "linux": {
+      "Contents/Resources/moduleinfo.json": "9a6330aadf4689ef68489b5f69ffa3e43e2a515b20eb90ed0446a617ec0708f3",
+      "Contents/x86_64-linux/VSTi-FX Reverb.so": "ced3c977ec62bd7ab5194064851cce108171f5c61f89c4f948ed81dc91a1534f"
+    },
+    "legacy": [
+      {
+        "Contents/Resources/moduleinfo.json": "937dfa0c9d18008ad8ef0fa6cea7f16a65ce52b4dfd4f3bd61b2e10ee1ed7720",
+        "Contents/x86_64-win/VSTi-FX Reverb.vst3": "3b37701510902f39bdd9b406730b9d13b4a548807ac38369fa4463320a37bb83"
+      },
+      {
+        "Contents/Resources/moduleinfo.json": "937dfa0c9d18008ad8ef0fa6cea7f16a65ce52b4dfd4f3bd61b2e10ee1ed7720",
+        "Contents/x86_64-win/VSTi-FX Reverb.vst3": "5172f6a97d8ff2b88655d9f8a11c6371170aab2c174a589b7632bf4335dcda41"
+      }
+    ],
+    "parameterIds": [
+      104069929,
+      476579205,
+      1542036782,
+      687443461,
+      1592705383,
+      1087130660,
+      1935303546,
+      1527879020,
+      1764640670,
+      2096282344,
+      1073477758,
+      881080983,
+      773352680
+    ]
+  },
+  {
+    "name": "VSTi-FX Delay",
+    "component": "ABCDEF019182FAEB5666785356666479",
+    "controller": "ABCDEF011234ABCD5666785356666479",
+    "parameters": 16,
+    "presets": 3,
+    "windows": {
+      "Contents/Resources/moduleinfo.json": "44cec7292f9df65d8c9198e3e67c38bf17ab71eff56f2e316d201c458b3618a5",
+      "Contents/x86_64-win/VSTi-FX Delay.vst3": "9752feb025357db2445bda8d8b6cee44277102275d9e2cc24f4537ffbd46f91e"
+    },
+    "linux": {
+      "Contents/Resources/moduleinfo.json": "8b464a4e13f10e31e8f6fec3012427c8ee227212829ccf13dbc526575bf831bf",
+      "Contents/x86_64-linux/VSTi-FX Delay.so": "c5b4ef6608168f685f9a7ddd43d54f637ec9fa20a9e8e99b607345337fc96018"
+    },
+    "legacy": [
+      {
+        "Contents/Resources/moduleinfo.json": "ec3d909a70e2f091e95942d7f93d594c99f4899da0c61e37ce8bf49891203f8d",
+        "Contents/x86_64-win/VSTi-FX Delay.vst3": "2c684fc3fecf4dd43a80a1ad6a2ab1b5c0f72f79dce770294d61c345b8e02ed2"
+      },
+      {
+        "Contents/Resources/moduleinfo.json": "ec3d909a70e2f091e95942d7f93d594c99f4899da0c61e37ce8bf49891203f8d",
+        "Contents/x86_64-win/VSTi-FX Delay.vst3": "f33842475c909c3d28eeccbe850fa190d48e01ff9870e31154c9d054208d4a2f"
+      }
+    ],
+    "parameterIds": [
+      1385652422,
+      104069929,
+      3545755,
+      833556568,
+      364720301,
+      1732108309,
+      422019367,
+      1397708898,
+      1935303546,
+      1527879020,
+      1764640670,
+      52536468,
+      833699828,
+      1073477758,
+      881080983,
+      773352680
+    ]
+  },
+  {
+    "name": "VSTi-FX Multiband",
+    "component": "ABCDEF019182FAEB5666785356666D62",
+    "controller": "ABCDEF011234ABCD5666785356666D62",
+    "parameters": 48,
+    "presets": 3,
+    "windows": {
+      "Contents/Resources/moduleinfo.json": "6820d8d939f9f5173be9f53690fd718063756caa1333f1e7ff608a0780159a10",
+      "Contents/x86_64-win/VSTi-FX Multiband.vst3": "efd26e748e2b8d3d6b80d1063277e417affbce342a8b4d279e938c9b3bb36322"
+    },
+    "linux": {
+      "Contents/Resources/moduleinfo.json": "50af0604ce5e30e437d428732045efa1952e32c4751a7eae33756a1f04a1d5e0",
+      "Contents/x86_64-linux/VSTi-FX Multiband.so": "b24ddff217732d85fb3e8c272229f8c5f63c0e5e1bfe303f09b943cabfca7e63"
+    },
+    "legacy": [
+      {
+        "Contents/Resources/moduleinfo.json": "5cda9ad53effc1385fb6fafd0dcedd095418e53349cc77acfcfbe3593b363f94",
+        "Contents/x86_64-win/VSTi-FX Multiband.vst3": "019954a48f574f9cdeaaecfab1b9a8bb73e4c304d5a97045725163a345d0c5e6"
+      }
+    ],
+    "parameterIds": [
+      93503710,
+      1459996715,
+      1460026506,
+      1460056297,
+      1460086088,
+      1194525468,
+      1250977819,
+      773352680,
+      1090598805,
+      559910568,
+      53815066,
+      2112279649,
+      1819230097,
+      550597852,
+      1472851618,
+      1472678876,
+      585040180,
+      1447414249,
+      404347355,
+      93878720,
+      22278738,
+      901130141,
+      1501480769,
+      1501308027,
+      79481555,
+      187434282,
+      754879644,
+      222961439,
+      372811027,
+      1251662430,
+      1530109920,
+      1529937178,
+      1721406578,
+      1074937963,
+      1105411933,
+      352044158,
+      723343316,
+      1602194719,
+      1558739071,
+      1558566329,
+      1215847953,
+      1962441644,
+      1455944222,
+      481126877,
+      1073875605,
+      1952727008,
+      1587368222,
+      1587195480
+    ]
+  },
+  {
+    "name": "VSTi-FX Saturation",
+    "component": "ABCDEF019182FAEB5666785356667374",
+    "controller": "ABCDEF011234ABCD5666785356667374",
+    "parameters": 10,
+    "presets": 3,
+    "windows": {
+      "Contents/Resources/moduleinfo.json": "efc24d4d95be3f26eb8faacf71ebcce419e64a958b6e7b3ca01125b118f49626",
+      "Contents/x86_64-win/VSTi-FX Saturation.vst3": "be5df4f3ff98bb9a8f769730b170bef88dbdd630aaab249a1ddca16ce1cd3ca3"
+    },
+    "linux": {
+      "Contents/Resources/moduleinfo.json": "9947a259e19f756fc0234704c52c781904f50bf2808e57db87146b48736dd1d4",
+      "Contents/x86_64-linux/VSTi-FX Saturation.so": "457681ef07d96a72fafd5f5fffbac3a24a26011a251cf488d84d5d10f256498a"
+    },
+    "legacy": [
+      {
+        "Contents/Resources/moduleinfo.json": "1545e69f4297056de42af5b4fdd14814c3810ef133b4c6bd660f8d7f4c5a7d0c",
+        "Contents/x86_64-win/VSTi-FX Saturation.vst3": "7bcdfd80aee826319c3747271bc84aa95d1109f411ddee72b07a65ca90800f2e"
+      }
+    ],
+    "parameterIds": [
+      104069929,
+      470715667,
+      1549202259,
+      3023545,
+      1006254847,
+      28191868,
+      1073477758,
+      1420097723,
+      1414150455,
+      773352680
+    ]
+  },
+  {
+    "name": "VSTi-FX Gate",
+    "component": "ABCDEF019182FAEB5666785356666774",
+    "controller": "ABCDEF011234ABCD5666785356666774",
+    "parameters": 29,
+    "presets": 3,
+    "windows": {
+      "Contents/Resources/moduleinfo.json": "3cf5fd8facd1626aa3ae466b37e17f424793e20ff80c1b48c0ed93419f19fc98",
+      "Contents/x86_64-win/VSTi-FX Gate.vst3": "dcde042ae53dfee44714da7b8323807fcefa0f16a5ebf850843383c330a03ad3"
+    },
+    "linux": {
+      "Contents/Resources/moduleinfo.json": "bd707e69293838add46402f104f4afa691428d0a9b969c427aeaf6d02abced54",
+      "Contents/x86_64-linux/VSTi-FX Gate.so": "793592ee7c23ab10663b6d5a0f164804be6065150d6b748f48edec593dd42533"
+    },
+    "legacy": [
+      {
+        "Contents/Resources/moduleinfo.json": "c6b7b3f674e1e5cf03e0753a0739c0a1a6ea508122eeb03c10e26c3a770e636a",
+        "Contents/x86_64-win/VSTi-FX Gate.vst3": "21602a2d4a9b0cb4d213ebdde689a9b29b0881f8c957ecac667fe325ffd990c0"
+      }
+    ],
+    "parameterIds": [
+      3357091,
+      743813330,
+      1668579069,
+      1091752230,
+      630356190,
+      109784966,
+      252859072,
+      108285963,
+      538201442,
+      652718046,
+      1250977819,
+      364720301,
+      773352680,
+      109761253,
+      109761254,
+      109761255,
+      109761256,
+      109761257,
+      109761258,
+      109761259,
+      109761260,
+      109761261,
+      1255115243,
+      1255115244,
+      1255115245,
+      1255115246,
+      1255115247,
+      1255115248,
+      1255115249
+    ]
+  },
+  {
+    "name": "VSTi-FX Stereo",
+    "component": "ABCDEF019182FAEB5666785356667372",
+    "controller": "ABCDEF011234ABCD5666785356667372",
+    "parameters": 11,
+    "presets": 3,
+    "windows": {
+      "Contents/Resources/moduleinfo.json": "d99410d6f24ca6b49e23e10d90934d73f3d53048482be1ba2ecec15bdcf2226c",
+      "Contents/x86_64-win/VSTi-FX Stereo.vst3": "edad2797b7620386c5e1c1a38c7da61781460fa190f27f294dda1d68041eb809"
+    },
+    "linux": {
+      "Contents/Resources/moduleinfo.json": "39e862452f2d000815f93fe3f5d212495fa70e455d72c0dca77dbd3a2a24c0d3",
+      "Contents/x86_64-linux/VSTi-FX Stereo.so": "36d3fd49f157d698451f8dde78efc8cdcdc67b0647978b93bdaf25fb0b8a2456"
+    },
+    "legacy": [
+      {
+        "Contents/Resources/moduleinfo.json": "c1ebb6a0045084bf188b9e2d77c11cd383c4ed4203022bca46c7ca8eb7215f53",
+        "Contents/x86_64-win/VSTi-FX Stereo.vst3": "5476c08a25b452709472cf0be979a822ace8f246008bda649d4202b0551bb1d3"
+      }
+    ],
+    "parameterIds": [
+      2096282344,
+      1646952702,
+      1073137109,
+      2085224550,
+      1733917053,
+      93166555,
+      731668547,
+      3543443,
+      916696784,
+      505973875,
+      773352680
+    ]
+  },
+  {
+    "name": "VSTi-FX Chorus",
+    "component": "ABCDEF019182FAEB5666785356666368",
+    "controller": "ABCDEF011234ABCD5666785356666368",
+    "parameters": 10,
+    "presets": 3,
+    "windows": {
+      "Contents/Resources/moduleinfo.json": "5afad453118f3ca7eb48158eba2fe180fcf8f8636ce091e851cc52c682a38974",
+      "Contents/x86_64-win/VSTi-FX Chorus.vst3": "3abb2025132bfcb4331f02a5b6478b8db75662e850f534f5bd3b3b077bae03af"
+    },
+    "linux": {
+      "Contents/Resources/moduleinfo.json": "1a38751faf1374913dc31438e28bff1e83013f10d4b5a090dd551dc5015223c4",
+      "Contents/x86_64-linux/VSTi-FX Chorus.so": "cd60773db61c0e5040c2fd5ee38853fc9beb26ed13ba7ec4bdb00ac5f2aaf941"
+    },
+    "legacy": [
+      {
+        "Contents/Resources/moduleinfo.json": "934ca1803dd28fdf486d88ed883473a329d4372d248e40658fee1be7df7aeda2",
+        "Contents/x86_64-win/VSTi-FX Chorus.vst3": "b3d0ced3ad14fb58b8d2bad2e7bf09cf20ed98a38599242c8a28df3e4954635f"
+      }
+    ],
+    "parameterIds": [
+      3357091,
+      3642105,
+      983464145,
+      1462014309,
+      422019367,
+      1721796418,
+      3545755,
+      364720301,
+      1073477758,
+      773352680
+    ]
+  },
+  {
+    "name": "VSTi-FX Transient",
+    "component": "ABCDEF019182FAEB566678535666746E",
+    "controller": "ABCDEF011234ABCD566678535666746E",
+    "parameters": 8,
+    "presets": 3,
+    "windows": {
+      "Contents/Resources/moduleinfo.json": "1fd83d2c45d5aa0d99e0d48b77d46e2ffeb8939e68c5903a6b2925573b013df0",
+      "Contents/x86_64-win/VSTi-FX Transient.vst3": "9a83566bd8181e015c049a8dff9f6f1ebf634ac02ea73902b3b26da141148446"
+    },
+    "linux": {
+      "Contents/Resources/moduleinfo.json": "45d37bfc6e6822196c38113848005b8c299560e152604d4ee2e3dcf760de827c",
+      "Contents/x86_64-linux/VSTi-FX Transient.so": "bdc7a085199cd446d848969cb15f8e282211086706f0406f915de68bdf53de1b"
+    },
+    "legacy": [
+      {
+        "Contents/Resources/moduleinfo.json": "93e0c58f41039fc98c90d54d74b6718c27c60b2d1042c1ede11f0874dc321e20",
+        "Contents/x86_64-win/VSTi-FX Transient.vst3": "07c0f005f2f06278a67dfc2c31b95d67e314aaa609c7a865cb86eb323e6c2b7f"
+      }
+    ],
+    "parameterIds": [
+      1668578773,
+      1312798746,
+      1599248193,
+      109648666,
+      926659613,
+      28191868,
+      1073477758,
+      773352680
+    ]
+  },
+  {
+    "name": "VSTi-FX Filter",
+    "component": "ABCDEF019182FAEB566678535666666C",
+    "controller": "ABCDEF011234ABCD566678535666666C",
+    "parameters": 16,
+    "presets": 3,
+    "windows": {
+      "Contents/Resources/moduleinfo.json": "4cf0603c9193d317ba4dc84cfc3a1caafc9f3866d8b17bf0ff616707ca042e1f",
+      "Contents/x86_64-win/VSTi-FX Filter.vst3": "7915e95cfcc75b3ea8418fb7a18440875f40613ee4c04cabdf228deddbc3a5fc"
+    },
+    "linux": {
+      "Contents/Resources/moduleinfo.json": "dfb1a063e5005850e90e1b0c2c1d91812cd8dedd7fe3a3156251889c7af33368",
+      "Contents/x86_64-linux/VSTi-FX Filter.so": "6c5e9a16a2c10144857e08c0b19d73aa546910ebce3dc46285e4132995eae4ba"
+    },
+    "legacy": [
+      {
+        "Contents/Resources/moduleinfo.json": "69e0d88dd258f2a9f4cf3f2c141ea008be3906b7a24da28301664aa31856ad80",
+        "Contents/x86_64-win/VSTi-FX Filter.vst3": "443da951f119581103207160144a9726e50345aaf1ab351b43a80172bbaf790b"
+      }
+    ],
+    "parameterIds": [
+      3357091,
+      104069929,
+      1254989109,
+      199910052,
+      113,
+      1549202259,
+      3642105,
+      983464145,
+      3545755,
+      364720301,
+      91773974,
+      557197006,
+      1668579069,
+      630356190,
+      1073477758,
+      773352680
+    ]
+  },
+  {
+    "name": "VSTi-FX DeEsser",
+    "component": "ABCDEF019182FAEB5666785356666473",
+    "controller": "ABCDEF011234ABCD5666785356666473",
+    "parameters": 10,
+    "presets": 3,
+    "windows": {
+      "Contents/Resources/moduleinfo.json": "e482e6f4c39d8dbc857b8f1f8e1c14023972c4a1220f2a7059c0c81211cfe24c",
+      "Contents/x86_64-win/VSTi-FX DeEsser.vst3": "4cedaabb522e3d2ac9cbe645ca4d3159a6f46e1422bca2b4d53335e65535c2da"
+    },
+    "linux": {
+      "Contents/Resources/moduleinfo.json": "c96e4407bbd47e42842d127661ef84029e7037ba293df932c01c458c7e42d37d",
+      "Contents/x86_64-linux/VSTi-FX DeEsser.so": "285be326b743f329216dcab15afc6b9d9c5d40afabd599958336bfac56e05bef"
+    },
+    "legacy": [
+      {
+        "Contents/Resources/moduleinfo.json": "6c98b21e93a7f7ac608411c915382e756a58d393b8236c9b10a4874a20c0d30b",
+        "Contents/x86_64-win/VSTi-FX DeEsser.vst3": "a062e67a6d8970a22f869a17c571f0d0c838b87f801e0fd9541e06347f4f810c"
+      }
+    ],
+    "parameterIds": [
+      1050615261,
+      915478735,
+      743813330,
+      252859072,
+      1668579069,
+      630356190,
+      3357091,
+      1231834127,
+      1044975047,
+      773352680
+    ]
+  },
+  {
+    "name": "VSTi-FX Pitch",
+    "component": "ABCDEF019182FAEB5666785356667074",
+    "controller": "ABCDEF011234ABCD5666785356667074",
+    "parameters": 10,
+    "presets": 3,
+    "windows": {
+      "Contents/Resources/moduleinfo.json": "98d1648bbe5be954353912e0fc79df4a16a6ed049e44e911cec6143bd4596a91",
+      "Contents/x86_64-win/VSTi-FX Pitch.vst3": "13d91ce6beb0a10598f1738589d9213ab4eb855be5d849e39a4f562a1ffe109c"
+    },
+    "linux": {
+      "Contents/Resources/moduleinfo.json": "1a03a710e964c6e125ac974aa4574c48d41d92c7f5e65549b4a21aa01227a48b",
+      "Contents/x86_64-linux/VSTi-FX Pitch.so": "8988b0e7120c4628864bd44555733e3ee98cf197c8be19a002b9ff2d1d3150c7"
+    },
+    "legacy": [
+      {
+        "Contents/Resources/moduleinfo.json": "2f04d49e612e538b3796939a6d138db86fd17d6ba79481bcb264dae2e58d8911",
+        "Contents/x86_64-win/VSTi-FX Pitch.vst3": "2e8f250d6c668aa07b205c7d0f4277be40eed53f3e2ce4fc630127edce10d33b"
+      }
+    ],
+    "parameterIds": [
+      109250890,
+      3506402,
+      1801332707,
+      1216836026,
+      150933929,
+      1622122302,
+      1836848722,
+      651215103,
+      1073477758,
+      773352680
+    ]
+  },
+  {
+    "name": "VSTi-FX Meter",
+    "component": "ABCDEF019182FAEB5666785356666D74",
+    "controller": "ABCDEF011234ABCD5666785356666D74",
+    "parameters": 2,
+    "presets": 0,
+    "windows": {
+      "Contents/Resources/moduleinfo.json": "ab249e38ded53a5898f056508e2ead644cece861f9937f9c26093844d4bbd543",
+      "Contents/x86_64-win/VSTi-FX Meter.vst3": "773eeb5a796fd97eaa073197caef3b554e28f1f9a91e72e784ebc289e0a7e38f"
+    },
+    "linux": {
+      "Contents/Resources/moduleinfo.json": "2007d8b0ff0ce011fd48fdf8b3e2a58d8aeecd146cd9ca765bd613add99f2532",
+      "Contents/x86_64-linux/VSTi-FX Meter.so": "fbb4cfc66a55c94e8b013207d83c8b1565adbc10bd117f2d3385c4df8fb3feec"
+    },
+    "legacy": [
+      {
+        "Contents/Resources/moduleinfo.json": "6b4d9502ed49bb83a9ea7439bcb147ab82d2b4a82b9b643d7499589e8fd53f0c",
+        "Contents/x86_64-win/VSTi-FX Meter.vst3": "b92e3c3267e181d9a492b283d43edac6c4329837b7cc3ef7bea5ec11dbcac8ff"
+      },
+      {
+        "Contents/Resources/moduleinfo.json": "6b4d9502ed49bb83a9ea7439bcb147ab82d2b4a82b9b643d7499589e8fd53f0c",
+        "Contents/x86_64-win/VSTi-FX Meter.vst3": "d0247e029514eb5596f03e39058197d7dbb927664d8767670f7b46af40d203e8"
+      }
+    ],
+    "parameterIds": [
+      108404047,
+      773352680
+    ]
+  },
+  {
+    "name": "VSTi-FX Oscilloscope",
+    "component": "ABCDEF019182FAEB5666785356666F73",
+    "controller": "ABCDEF011234ABCD5666785356666F73",
+    "parameters": 8,
+    "presets": 2,
+    "windows": {
+      "Contents/Resources/moduleinfo.json": "e08ba4b81e0e6c9836f061bb2e760b18f0b45eeb167b5837d0d737ca1b0abc1c",
+      "Contents/x86_64-win/VSTi-FX Oscilloscope.vst3": "a92b5b6ea6b4cb3b4745c7647d123cbda5121f4ceb7e48d8c388b20b80b4b706"
+    },
+    "linux": {
+      "Contents/Resources/moduleinfo.json": "c69eee4259c3c966395134118f8a4a906990f882b47ccac647b9c4b8524a62bd",
+      "Contents/x86_64-linux/VSTi-FX Oscilloscope.so": "fae91b5804606974f9ba5a5b11fc0461993d8e45c82d17b283978285ca00e5c4"
+    },
+    "legacy": [
+      {
+        "Contents/Resources/moduleinfo.json": "3ae368e40dcadd4bdf07f928c69ec9499780128ad8f083377806862be2bb9ab9",
+        "Contents/x86_64-win/VSTi-FX Oscilloscope.vst3": "83acdbb4ac45000d308b28860c677cef718a1cd3c7beaef2dc3522ab94c037bd"
+      }
+    ],
+    "parameterIds": [
+      1669418033,
+      1432626128,
+      1087591864,
+      361476226,
+      375366628,
+      905456189,
+      899407553,
+      881080983
+    ]
+  },
+  {
+    "name": "VSTi-FX Spectrum",
+    "component": "ABCDEF019182FAEB5666785356667370",
+    "controller": "ABCDEF011234ABCD5666785356667370",
+    "parameters": 6,
+    "presets": 2,
+    "windows": {
+      "Contents/Resources/moduleinfo.json": "4a6d991f73e68470a4db1de7e465835c18bd79501bcecec3406166b7b7adf842",
+      "Contents/x86_64-win/VSTi-FX Spectrum.vst3": "8a183e0b0026197827ae18962a8faf1a90b5e4941a452a4eb24d827b56d1ce11"
+    },
+    "linux": {
+      "Contents/Resources/moduleinfo.json": "046201502919cfba90711a73216dab3d8db63da31c6ee5b50943fe6ab0365dac",
+      "Contents/x86_64-linux/VSTi-FX Spectrum.so": "e5ba06cc3d1a71298fe73b2a8a1ef039950ad7cbc7daf4b660cabb920a45d3aa"
+    },
+    "legacy": [
+      {
+        "Contents/Resources/moduleinfo.json": "e16ca5677a5c2505f123c4b36d19d3fa9d0a1ab6f6f6fc6ca97fbfca43102c83",
+        "Contents/x86_64-win/VSTi-FX Spectrum.vst3": "55337d57a0510c355ae3a6a76e450effd37473923fc241e7967e938d3b332d5a"
+      }
+    ],
+    "parameterIds": [
+      1121336748,
+      1432626128,
+      1487745617,
+      554037279,
+      252859072,
+      1279439784
+    ]
+  }
+]

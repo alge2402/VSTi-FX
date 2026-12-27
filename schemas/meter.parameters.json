@@ -1,0 +1,10 @@
+{
+  "name": "VSTi-FX Meter",
+  "stateVersion": 1,
+  "componentClassId": "ABCDEF019182FAEB5666785356666D74",
+  "controllerClassId": "ABCDEF011234ABCD5666785356666D74",
+  "parameters": [
+    {"id": "reset", "vst3ParamId": 108404047, "name": "Reset", "description": "Reset measurement on the rising edge", "unit": "", "normalizedRange": [0, 1], "physicalRange": [0, 1], "default": 0, "automation": true, "scale": "toggle", "choices": ["Off", "On"]},
+    {"id": "bypass", "vst3ParamId": 773352680, "name": "Bypass", "description": "Pass through audio and pause measurement", "unit": "", "normalizedRange": [0, 1], "physicalRange": [0, 1], "default": 0, "automation": true, "scale": "toggle", "choices": ["Off", "On"]}
+  ]
+}

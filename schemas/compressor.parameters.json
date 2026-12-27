@@ -1,0 +1,25 @@
+{
+  "name": "VSTi-FX Compressor",
+  "stateVersion": 1,
+  "componentClassId": "ABCDEF019182FAEB5666785356666370",
+  "controllerClassId": "ABCDEF011234ABCD5666785356666370",
+  "parameters": [
+    {"id": "threshold_db", "vst3ParamId": 743813330, "name": "Threshold", "description": "Level above which gain reduction engages", "unit": "dB", "normalizedRange": [0, 1], "physicalRange": [-60, 0], "default": -18, "automation": true, "scale": "linear", "choices": []},
+    {"id": "ratio", "vst3ParamId": 108285963, "name": "Ratio", "description": "Compression ratio above the threshold", "unit": ":1", "normalizedRange": [0, 1], "physicalRange": [1, 30], "default": 4, "automation": true, "scale": "logarithmic", "choices": []},
+    {"id": "attack_ms", "vst3ParamId": 1668579069, "name": "Attack", "description": "Gain reduction attack time constant", "unit": "ms", "normalizedRange": [0, 1], "physicalRange": [0.1, 150], "default": 10, "automation": true, "scale": "logarithmic", "choices": []},
+    {"id": "release_ms", "vst3ParamId": 630356190, "name": "Release", "description": "Gain recovery time constant", "unit": "ms", "normalizedRange": [0, 1], "physicalRange": [10, 1500], "default": 110, "automation": true, "scale": "logarithmic", "choices": []},
+    {"id": "knee_db", "vst3ParamId": 1571715322, "name": "Knee", "description": "Soft-knee width. Zero selects hard knee", "unit": "dB", "normalizedRange": [0, 1], "physicalRange": [0, 36], "default": 6, "automation": true, "scale": "linear", "choices": []},
+    {"id": "makeup_db", "vst3ParamId": 1286510452, "name": "Makeup", "description": "Gain added to the compressed path", "unit": "dB", "normalizedRange": [0, 1], "physicalRange": [-6, 30], "default": 0, "automation": true, "scale": "linear", "choices": []},
+    {"id": "lookahead_ms", "vst3ParamId": 1044844675, "name": "Lookahead", "description": "Detector lead for feedforward or external control", "unit": "ms", "normalizedRange": [0, 1], "physicalRange": [0, 20], "default": 2, "automation": true, "scale": "linear", "choices": []},
+    {"id": "mix_pct", "vst3ParamId": 1073477758, "name": "Parallel", "description": "Blend between compressed and latency-aligned dry audio", "unit": "%", "normalizedRange": [0, 1], "physicalRange": [0, 100], "default": 100, "automation": true, "scale": "linear", "choices": []},
+    {"id": "stereo_link_pct", "vst3ParamId": 864555907, "name": "Stereo Link", "description": "How strongly the louder detector links stereo gain", "unit": "%", "normalizedRange": [0, 1], "physicalRange": [0, 100], "default": 100, "automation": true, "scale": "linear", "choices": []},
+    {"id": "sc_hpf_hz", "vst3ParamId": 538201442, "name": "SC Low Cut", "description": "High-pass detector filter. At 20 Hz the filter is bypassed", "unit": "Hz", "normalizedRange": [0, 1], "physicalRange": [20, 1600], "default": 20, "automation": true, "scale": "logarithmic", "choices": []},
+    {"id": "sc_lpf_hz", "vst3ParamId": 652718046, "name": "SC High Cut", "description": "Low-pass detector filter. At 20 kHz the filter is bypassed", "unit": "Hz", "normalizedRange": [0, 1], "physicalRange": [120, 20000], "default": 20000, "automation": true, "scale": "logarithmic", "choices": []},
+    {"id": "auto_release", "vst3ParamId": 1062833527, "name": "Auto Release", "description": "Vary release according to gain reduction", "unit": "", "normalizedRange": [0, 1], "physicalRange": [0, 1], "default": 0, "automation": true, "scale": "toggle", "choices": ["Off", "On"]},
+    {"id": "detector", "vst3ParamId": 1048254406, "name": "Detector", "description": "Select sample peak or smoothed RMS detection", "unit": "", "normalizedRange": [0, 1], "physicalRange": [0, 1], "default": 0, "automation": true, "scale": "enumeration", "choices": ["Peak", "RMS"]},
+    {"id": "topology", "vst3ParamId": 1196016239, "name": "Topology", "description": "Select feedforward or internal feedback detection", "unit": "", "normalizedRange": [0, 1], "physicalRange": [0, 1], "default": 0, "automation": true, "scale": "enumeration", "choices": ["Feedforward", "Feedback"]},
+    {"id": "sc_source", "vst3ParamId": 852663530, "name": "SC Source", "description": "Use the main input or the host auxiliary input", "unit": "", "normalizedRange": [0, 1], "physicalRange": [0, 1], "default": 0, "automation": true, "scale": "enumeration", "choices": ["Internal", "External"]},
+    {"id": "sc_listen", "vst3ParamId": 646660758, "name": "SC Listen", "description": "Route the filtered sidechain signal to the output", "unit": "", "normalizedRange": [0, 1], "physicalRange": [0, 1], "default": 0, "automation": true, "scale": "toggle", "choices": ["Off", "On"]},
+    {"id": "bypass", "vst3ParamId": 773352680, "name": "Bypass", "description": "Pass latency-aligned dry audio", "unit": "", "normalizedRange": [0, 1], "physicalRange": [0, 1], "default": 0, "automation": true, "scale": "toggle", "choices": ["Off", "On"]}
+  ]
+}

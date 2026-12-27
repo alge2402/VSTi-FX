@@ -1,0 +1,21 @@
+{
+  "name": "VSTi-FX Reverb",
+  "stateVersion": 1,
+  "componentClassId": "ABCDEF019182FAEB5666785356667262",
+  "controllerClassId": "ABCDEF011234ABCD5666785356667262",
+  "parameters": [
+    {"id": "model", "vst3ParamId": 104069929, "name": "Algorithm", "description": "Choose the room geometry and density", "unit": "", "normalizedRange": [0, 1], "physicalRange": [0, 4], "default": 1, "automation": true, "scale": "enumeration", "choices": ["Room", "Hall", "Plate", "Chamber", "Ambient"]},
+    {"id": "predelay_ms", "vst3ParamId": 476579205, "name": "Pre-Delay", "description": "Time before the first reverb input", "unit": "ms", "normalizedRange": [0, 1], "physicalRange": [0, 250], "default": 22, "automation": true, "scale": "linear", "choices": []},
+    {"id": "decay_s", "vst3ParamId": 1542036782, "name": "Decay", "description": "Approximate mid-band reverberation time to lose 60 dB", "unit": "s", "normalizedRange": [0, 1], "physicalRange": [0.1, 35], "default": 2.4, "automation": true, "scale": "logarithmic", "choices": []},
+    {"id": "early_pct", "vst3ParamId": 687443461, "name": "Early Reflections", "description": "Mix early reflections with the diffuse reverb field", "unit": "%", "normalizedRange": [0, 1], "physicalRange": [0, 100], "default": 25, "automation": true, "scale": "linear", "choices": []},
+    {"id": "diffusion_pct", "vst3ParamId": 1592705383, "name": "Diffusion", "description": "Controls density of the input diffusion network", "unit": "%", "normalizedRange": [0, 1], "physicalRange": [0, 100], "default": 70, "automation": true, "scale": "linear", "choices": []},
+    {"id": "damping_pct", "vst3ParamId": 1087130660, "name": "Damping", "description": "Absorb high frequencies in the recirculating field", "unit": "%", "normalizedRange": [0, 1], "physicalRange": [0, 100], "default": 45, "automation": true, "scale": "linear", "choices": []},
+    {"id": "low_cut_hz", "vst3ParamId": 1935303546, "name": "Low Cut", "description": "High-pass filter on the wet output", "unit": "Hz", "normalizedRange": [0, 1], "physicalRange": [20, 2000], "default": 70, "automation": true, "scale": "logarithmic", "choices": []},
+    {"id": "high_cut_hz", "vst3ParamId": 1527879020, "name": "High Cut", "description": "Low-pass filter on the wet output", "unit": "Hz", "normalizedRange": [0, 1], "physicalRange": [300, 20000], "default": 11500, "automation": true, "scale": "logarithmic", "choices": []},
+    {"id": "modulation_pct", "vst3ParamId": 1764640670, "name": "Modulation", "description": "Modulate delay taps to reduce stationary resonances", "unit": "%", "normalizedRange": [0, 1], "physicalRange": [0, 100], "default": 28, "automation": true, "scale": "linear", "choices": []},
+    {"id": "width_pct", "vst3ParamId": 2096282344, "name": "Stereo Width", "description": "Scale the side component of the wet signal", "unit": "%", "normalizedRange": [0, 1], "physicalRange": [0, 200], "default": 100, "automation": true, "scale": "linear", "choices": []},
+    {"id": "mix_pct", "vst3ParamId": 1073477758, "name": "Dry/Wet", "description": "Blend dry and reverberated audio", "unit": "%", "normalizedRange": [0, 1], "physicalRange": [0, 100], "default": 22, "automation": true, "scale": "linear", "choices": []},
+    {"id": "freeze", "vst3ParamId": 881080983, "name": "Freeze", "description": "Hold the field and fade out new input", "unit": "", "normalizedRange": [0, 1], "physicalRange": [0, 1], "default": 0, "automation": true, "scale": "toggle", "choices": ["Off", "On"]},
+    {"id": "bypass", "vst3ParamId": 773352680, "name": "Bypass", "description": "Pass dry audio with a short crossfade", "unit": "", "normalizedRange": [0, 1], "physicalRange": [0, 1], "default": 0, "automation": true, "scale": "toggle", "choices": ["Off", "On"]}
+  ]
+}
